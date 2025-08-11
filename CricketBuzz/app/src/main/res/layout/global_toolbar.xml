@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/9/24, 6:20 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/9/24, 6:20 AM
+  ~  **********************************************************************/
+  -->
+
+<RelativeLayout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_lay"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_33sdp"
+    android:layout_marginTop="@dimen/_6sdp">
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@+id/back_btn"
+        android:paddingTop="@dimen/_3sdp"
+        android:paddingBottom="@dimen/_3sdp"
+        android:layout_width="@dimen/_36sdp"
+        android:layout_alignParentStart="true"
+        android:layout_centerInParent="true"
+        android:layout_height="match_parent"
+        android:tint="@color/white"
+        android:layout_centerVertical="true"
+        android:paddingStart="@dimen/_10sdp"
+        android:paddingEnd="@dimen/_7sdp"
+        app:srcCompat="@drawable/ic_back"/>
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@+id/back_btn_mode"
+        android:visibility="gone"
+        android:paddingTop="@dimen/_3sdp"
+        android:paddingBottom="@dimen/_3sdp"
+        android:layout_width="@dimen/_36sdp"
+        android:layout_alignParentStart="true"
+        android:layout_centerInParent="true"
+        android:layout_height="match_parent"
+        android:tint="@color/primary_text"
+        android:layout_centerVertical="true"
+        android:paddingStart="@dimen/_10sdp"
+        android:paddingEnd="@dimen/_7sdp"
+        app:srcCompat="@drawable/ic_back"/>
+    <TextView
+        android:visibility="gone"
+        android:textSize="@dimen/_16ssp"
+        android:textColor="@color/white"
+        android:ellipsize="end"
+        android:id="@+id/section_name"
+        android:layout_centerInParent="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/_5sdp"
+        android:layout_toEndOf="@+id/back_btn"
+        app:fontFamily="@font/abc_diatype_medium"/>
+
+</RelativeLayout>

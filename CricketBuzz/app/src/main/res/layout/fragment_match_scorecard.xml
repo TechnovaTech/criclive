@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/18/24, 8:55 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/18/24, 8:55 PM
+  ~  **********************************************************************/
+  -->
+
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.nextzen.cricketbuzz.ui.custom.RecyclerViewInViewPagerOnlyHorizontal
+        android:id="@+id/teamNamesTabRecycler"
+        android:paddingTop="@dimen/_3sdp"
+        android:paddingBottom="@dimen/_3sdp"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:paddingStart="@dimen/_13sdp"
+        android:paddingEnd="@dimen/_13sdp"/>
+
+    <TextView
+        android:textSize="@dimen/_15ssp"
+        android:textColor="#ffc85f"
+        android:gravity="center_horizontal"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/scorecard_not_available"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:fontFamily="@font/abc_diatype_bold"/>
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginStart="@dimen/_5sdp"
+        android:layout_marginEnd="@dimen/_5sdp"
+        android:id="@+id/scorecardViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/primary_bg"
+        android:layout_below="@+id/teamNamesTabRecycler" />
+    <!--  <androidx.recyclerview.widget.RecyclerView
+          android:id="@+id/scorecardRecyclerView2"
+          android:visibility="gone"
+          android:clipToPadding="false"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:layout_marginTop="@dimen/_10sdp"
+          android:layout_below="@+id/teamNamesTabRecycler"/>-->
+</RelativeLayout>

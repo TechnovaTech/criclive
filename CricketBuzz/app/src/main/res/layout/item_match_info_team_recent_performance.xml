@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/16/24, 11:33 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/16/24, 11:33 AM
+  ~  **********************************************************************/
+  -->
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="3dp"
+    android:gravity="center"
+    android:orientation="horizontal">
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/teamForm"
+        android:layout_width="23dp"
+        android:layout_height="23dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/corner_rounded_win"
+        android:fontFamily="@font/abc_diatype_bold"
+        android:gravity="center"
+        android:text="W"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_13ssp"/>
+
+</RelativeLayout>

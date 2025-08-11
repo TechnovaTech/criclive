@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/9/24, 9:39 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/9/24, 9:39 PM
+  ~  **********************************************************************/
+  -->
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="@dimen/_10sdp"
+    android:id="@+id/card_item"
+    android:background="@color/primary_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/squad_player_iv"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@+id/squad_player_iv"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/squad_player_iv"
+        app:layout_constraintTop_toTopOf="@+id/squad_player_iv">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/_12ssp"
+            android:textColor="@color/primary_text"
+            android:id="@+id/squad_player_name_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:fontFamily="@font/abc_diatype_medium"
+            android:layout_marginHorizontal="@dimen/_10sdp"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/_10ssp"
+            android:textColor="@color/secondary_txt"
+            android:id="@+id/squad_player_role_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:fontFamily="@font/abc_diatype_regular"
+            android:layout_marginHorizontal="@dimen/_10sdp"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/change_theme_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true">
+
+    <androidx.cardview.widget.CardView
+        android:elevation="0dp"
+        app:cardCornerRadius="@dimen/_10sdp"
+        android:layout_marginHorizontal="@dimen/_50sdp"
+        android:layout_marginLeft="@dimen/_50sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_marginRight="@dimen/_50sdp"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_250sdp">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/theme_sample_img_view"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_250sdp"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/light_theme_prototype"/>
+
+    </androidx.cardview.widget.CardView>
+    <RadioGroup
+        android:orientation="horizontal"
+        android:id="@+id/switch_theme_radio_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_75sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginRight="@dimen/_75sdp"
+        android:layout_marginHorizontal="@dimen/_75sdp">
+        <RadioButton
+            android:textColor="@color/primary_text"
+            android:id="@+id/light_theme_btn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Light"
+            android:layout_weight="1"
+            android:fontFamily="@font/abc_diatype_regular"
+            android:layout_marginStart="@dimen/_20sdp"
+            android:buttonTint="@color/blue"/>
+        <RadioButton
+            android:textColor="@color/primary_text"
+            android:id="@+id/dark_theme_btn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Dark"
+            android:layout_weight="1"
+            android:fontFamily="@font/abc_diatype_regular"
+            android:layout_marginEnd="@dimen/_20sdp"
+            android:buttonTint="@color/blue"/>
+    </RadioGroup>
+    <View
+        android:background="@color/low_contrast_fg"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_1sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginLeft="@dimen/_16sdp"
+        android:layout_marginRight="@dimen/_16sdp"
+        android:layout_marginHorizontal="@dimen/_16sdp"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/choose_theme_button"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginLeft="@dimen/_50sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_marginRight="@dimen/_50sdp"
+        android:layout_marginBottom="@dimen/_40sdp"
+        android:layout_marginHorizontal="@dimen/_50sdp"
+        app:cardBackgroundColor="@color/tab_selected"
+        app:cardCornerRadius="@dimen/_7sdp">
+        <LinearLayout
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <TextView
+                android:textSize="@dimen/_12sdp"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:id="@+id/choose_theme_button_text"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="Save Theme"
+                android:alpha="0.9"
+                android:fontFamily="@font/abc_diatype_medium"
+                android:textAlignment="center"
+                app:fontFamily="@font/abc_diatype_medium"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

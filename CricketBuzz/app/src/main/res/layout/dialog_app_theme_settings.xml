@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/7/24, 3:09 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/7/24, 3:09 PM
+  ~  **********************************************************************/
+  -->
+
+<androidx.core.widget.NestedScrollView  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:background="@color/transparent"
+    android:layout_height="match_parent"
+    android:fillViewport="false">
+
+    <LinearLayout
+        android:gravity="bottom"
+        android:orientation="vertical"
+        android:id="@+id/main_background"
+        android:background="@drawable/top_round_dialog_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.cardview.widget.CardView
+            android:elevation="0dp"
+            app:cardElevation="0.3dp"
+            app:contentPadding="0dp"
+            app:cardCornerRadius="@dimen/_15sdp"
+            android:layout_marginHorizontal="@dimen/_50sdp"
+            android:layout_height="@dimen/_250sdp"
+            android:layout_marginLeft="@dimen/_50sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginRight="@dimen/_50sdp"
+            android:layout_width="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_gravity="center"
+                android:id="@+id/prototype_image"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_250sdp"
+                android:scaleType="fitXY"
+                app:srcCompat="@drawable/dark_theme_prototype"/>
+
+
+        </androidx.cardview.widget.CardView>
+
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/select_theme_checkbox_layout"
+            android:paddingBottom="@dimen/_20sdp"
+            android:visibility="visible"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_20sdp"
+            android:layout_marginEnd="@dimen/_20sdp">
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:id="@+id/dark_theme_click_area"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+                <TextView
+                    android:textSize="@dimen/_14ssp"
+                    android:textColor="@color/primary_text"
+                    android:id="@+id/dark_mode_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/_8sdp"
+                    android:text="Dark"
+                    android:fontFamily="@font/abc_diatype_bold"/>
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/tick_dark"
+                    app:srcCompat="@drawable/ic_tick"
+                    android:layout_width="@dimen/_22sdp"
+                    android:layout_height="@dimen/_22sdp"/>
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:id="@+id/light_theme_click_area"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+                <TextView
+                    android:textSize="@dimen/_14ssp"
+                    android:textColor="@color/primary_text"
+                    android:id="@+id/light_mode_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/_8sdp"
+                    android:text="Light"
+                    android:fontFamily="@font/abc_diatype_bold"/>
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/tick_light"
+                    android:layout_width="@dimen/_22sdp"
+                    app:srcCompat="@drawable/ic_theme_unselected"
+                    android:layout_height="@dimen/_22sdp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <View
+            android:id="@+id/separator"
+            android:background="@color/secondary_fg"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+        <androidx.cardview.widget.CardView
+            android:elevation="0dp"
+            app:cardElevation="0dp"
+            android:id="@+id/choose_theme_button"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginLeft="@dimen/_50sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginRight="@dimen/_50sdp"
+            android:layout_marginBottom="@dimen/_40sdp"
+            android:layout_marginHorizontal="@dimen/_50sdp"
+            app:cardBackgroundColor="@color/tab_selected"
+            app:cardCornerRadius="@dimen/_7sdp">
+            <LinearLayout
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <TextView
+                    android:textSize="@dimen/_14ssp"
+                    android:textColor="@color/white"
+                    android:gravity="center"
+                    android:id="@+id/choose_theme_button_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:text="Save Theme"
+                    android:alpha="0.9"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    android:textAlignment="center"
+                    app:fontFamily="@font/abc_diatype_medium"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/9/24, 4:28 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/9/24, 4:28 PM
+  ~  **********************************************************************/
+  -->
+
+<RelativeLayout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_marginTop="@dimen/_15sdp"
+        android:layout_marginBottom="@dimen/_15sdp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/card_item"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_42sdp"
+        android:paddingStart="@dimen/_7sdp"
+        android:paddingEnd="@dimen/_12sdp">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/points_table_team_content_holder"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="9">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:layout_gravity="center"
+                android:id="@+id/team_flag"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:src="@drawable/placeholder"/>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginStart="@dimen/_12sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/_3sdp"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:textSize="@dimen/_15ssp"
+                    android:textColor="@color/primary_text"
+                    android:ellipsize="marquee"
+                    android:gravity="center_vertical"
+                    android:id="@+id/team_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text=""
+                    android:scrollHorizontally="true"
+                    android:singleLine="true"
+                    android:includeFontPadding="false"
+                    android:marqueeRepeatLimit="2"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    app:fontFamily="@font/abc_diatype_medium"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:textSize="@dimen/_12ssp"
+                    android:textColor="@color/secondary_txt"
+                    android:id="@+id/total_player"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:includeFontPadding="false"
+                    android:fontFamily="@font/abc_diatype_regular"
+                    app:fontFamily="@font/abc_diatype_regular"/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+        </LinearLayout>
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:contentDescription="@string/app_name"
+            app:srcCompat="@drawable/ic_next"
+            app:tint="@color/secondary_txt" />
+
+    </LinearLayout>
+    <View
+        android:background="@color/low_contrast_fg"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@+id/element_dynamic_series_point_table_background"/>
+
+</RelativeLayout>

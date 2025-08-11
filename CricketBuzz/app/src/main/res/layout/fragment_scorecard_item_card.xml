@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/18/24, 10:46 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/18/24, 10:46 PM
+  ~  **********************************************************************/
+  -->
+
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:paddingBottom="@dimen/_30sdp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/scorecardBatsman"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/_5sdp"
+            android:paddingEnd="@dimen/_5sdp"
+            android:nestedScrollingEnabled="false"
+            android:clipToPadding="false"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal" />
+
+        <LinearLayout
+            android:paddingEnd="@dimen/_5sdp"
+            android:paddingStart="@dimen/_5sdp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:orientation="horizontal"
+                android:id="@+id/extra_total_container"
+                android:background="@drawable/primary_fg_bottom_rounded_6dp"
+                android:paddingTop="@dimen/_15sdp"
+                android:paddingBottom="@dimen/_15sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:textSize="@dimen/_13ssp"
+                    android:textColor="@color/secondary_txt"
+                    android:id="@+id/extras"
+                    android:paddingLeft="20dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Extras:"
+                    android:layout_weight="5"
+                    android:textAllCaps="false"
+                    android:fontFamily="@font/abc_diatype_bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+                <TextView
+                    android:textSize="@dimen/_18ssp"
+                    android:textColor="@color/white"
+                    android:id="@+id/extra_value"
+                    android:paddingLeft="12dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:layout_weight="5"
+                    android:textAllCaps="false"
+                    android:fontFamily="@font/rajdhani_bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@+id/extras"
+                    app:layout_constraintTop_toTopOf="parent"/>
+                <TextView
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:textSize="@dimen/_13ssp"
+                    android:textColor="@color/white"
+                    android:id="@+id/extra_types"
+                    android:paddingTop="4dp"
+                    android:paddingRight="12dp"
+                    android:paddingBottom="4dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:layout_weight="5"
+                    android:alpha="0.7"
+                    android:textAllCaps="false"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@+id/extra_value"
+                    app:layout_constraintTop_toTopOf="parent"/>
+                <TextView
+                    android:textSize="@dimen/_13ssp"
+                    android:textColor="@color/white"
+                    android:id="@+id/value"
+                    android:paddingTop="8dp"
+                    android:paddingRight="12dp"
+                    android:paddingBottom="8dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="5"
+                    android:textAllCaps="false"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    android:textAlignment="center"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <View
+                android:id="@+id/seperator"
+                android:background="#2c4245"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"/>
+
+            <RelativeLayout
+                android:orientation="vertical"
+                android:id="@+id/layout_next_batsman"
+                android:background="@drawable/full_rounded_ce_primary_fg_6sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_marginBottom="@dimen/_7sdp">
+                <TextView
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary_text"
+                    android:gravity="top|right"
+                    android:id="@+id/container_title"
+                    android:paddingLeft="@dimen/_16sdp"
+                    android:paddingTop="9dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Yet to bat : "
+                    android:layout_alignParentTop="true"
+                    android:textAllCaps="false"
+                    android:fontFamily="@font/abc_diatype_bold"/>
+                <View
+                    android:id="@+id/separator2"
+                    android:background="@color/low_contrast_fg_batting"
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:layout_below="@+id/container_title"/>
+                <com.nextzen.cricketbuzz.ui.custom.NestedScrollableHost
+                    android:layout_below="@+id/separator2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/yet_to_bat_recycler"
+                        android:fadingEdge="horizontal"
+                        android:fadingEdgeLength="@dimen/_12sdp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        tools:itemCount="1"
+                        tools:listitem="@layout/item_scorecard_yet_to_bat_card"
+                        android:layout_marginTop="@dimen/_8sdp"
+                        android:layout_marginBottom="@dimen/_10sdp"
+                        android:requiresFadingEdge="horizontal"
+                        android:paddingStart="@dimen/_12sdp"/>
+
+                </com.nextzen.cricketbuzz.ui.custom.NestedScrollableHost>
+            </RelativeLayout>
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <View
+                android:background="@drawable/all_round_6sdp_transparent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/nativeBanner2"
+                android:layout_alignBottom="@+id/nativeBanner2"
+                android:alpha="0.05"/>
+            <View
+                android:background="@drawable/all_round_6sdp_transparent_light"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/nativeBanner2"
+                android:layout_alignBottom="@+id/nativeBanner2"
+                android:alpha="1"/>
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/nativeBanner2">
+                <com.nextzen.cricketbuzz.ui.custom.FacebookNativeBannerAdView
+                    android:id="@+id/nativeAdsBanner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <com.nextzen.cricketbuzz.ui.custom.AdMobNativeBannerAdsView
+                    android:id="@+id/adMobNativeAdsBanner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </RelativeLayout>
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/_20sdp"
+            android:id="@+id/layout_bowler"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:textSize="@dimen/_17ssp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_text"
+                android:paddingLeft="@dimen/_16sdp"
+                android:paddingRight="12dp"
+                android:paddingBottom="@dimen/_10sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bowling"
+                android:includeFontPadding="false"
+                android:alpha="0.87"
+                android:fontFamily="@font/abc_diatype_bold"
+                android:paddingStart="@dimen/_16sdp"
+                android:paddingEnd="12dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/scorecardBowler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/_5sdp"
+                android:paddingEnd="@dimen/_5sdp"
+                android:nestedScrollingEnabled="false"
+                android:clipToPadding="false"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="2dp"
+                android:orientation="horizontal" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/_20sdp"
+            android:id="@+id/layout_fow"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:textSize="@dimen/_17ssp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_text"
+                android:paddingLeft="@dimen/_16sdp"
+                android:paddingRight="12dp"
+                android:paddingBottom="@dimen/_10sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fall of Wickets"
+                android:includeFontPadding="false"
+                android:alpha="0.87"
+                android:fontFamily="@font/abc_diatype_bold"
+                android:paddingStart="@dimen/_16sdp"
+                android:paddingEnd="12dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/scorecardFow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/_5sdp"
+                android:paddingEnd="@dimen/_5sdp"
+                android:nestedScrollingEnabled="false"
+                android:clipToPadding="false"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="2dp"
+                android:orientation="horizontal" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

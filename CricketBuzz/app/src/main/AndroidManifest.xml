@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ /**********************************************************************
+  ~  * Freecode
+  ~  *
+  ~  * Created by Freecodeoffiical on 8/5/25, 3:13 AM
+  ~  * Software Free Code Official
+  ~  * Copyright FreeCode 2025 . All rights reserved.
+  ~  * Last modified 8/5/25, 1:35 AM
+  ~  **********************************************************************/
+  -->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <queries>
+        <intent>
+            <action android:name="androidx.browser.customtabs.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="http"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="market"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="true"
+        android:usesCleartextTraffic="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="false"
+        android:hardwareAccelerated="true"
+        android:largeHeap="true"
+        android:name=".MvpApplication"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/Theme.CrickTimeLive"
+        tools:targetApi="31"
+        tools:ignore="UnusedAttribute">
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713"/>
+
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.ActivitySplash"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <service
+            android:name=".services.MyFirebaseMessagingService"
+            android:exported="true"
+            android:permission="android.permission.POST_NOTIFICATIONS">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.SeriesStatsActivity.ActivitySeriesStats"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.favoriteTeamActivity.ActivityFavoriteTeam"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.seriesActivity.SeriesActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.newsActivity.NewsDetailsActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.PlayerProfile.ActivityPlayerProfile"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.RankingActivity.ActivityMensRanking"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.RankingActivity.ActivityWomenRanking"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.ActivityWebView"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.matchDetails.ActivityLiveMatch"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.ActivityDrawPermissionDemo"
+            android:exported="true"
+            android:theme="@style/Theme.CrickTimeLive">
+        </activity>
+        <activity
+            android:name="com.nextzen.cricketbuzz.ui.activity.SeriesDetails.ActivitySeriesDetails"
+            android:theme="@style/Theme.CrickTimeLive"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:configChanges="uiMode">
+            <intent-filter>
+                <action android:name="OPEN_SERIES_INSIDE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".ui.widget.FloatingScoreWidgetService"
+            android:enabled="true"
+            android:exported="false"/>
+    </application>
+
+</manifest>

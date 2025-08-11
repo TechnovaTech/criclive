@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/21/24, 10:40 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/21/24, 10:40 PM
+  ~  **********************************************************************/
+  -->
+
+<vector  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:height="20dp"
+    android:width="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <path
+        android:fillColor="#9fa3a7"
+        android:pathData="M10.0013,1.6665C6.7763,1.6665 4.168,4.2748 4.168,7.4998C4.168,11.8748 10.0013,18.3332 10.0013,18.3332C10.0013,18.3332 15.8346,11.8748 15.8346,7.4998C15.8346,4.2748 13.2263,1.6665 10.0013,1.6665ZM10.0013,9.5832C8.8513,9.5832 7.918,8.6498 7.918,7.4998C7.918,6.3498 8.8513,5.4165 10.0013,5.4165C11.1513,5.4165 12.0846,6.3498 12.0846,7.4998C12.0846,8.6498 11.1513,9.5832 10.0013,9.5832Z"
+        android:strokeAlpha="0.6"
+        android:fillAlpha="0.6"/>
+</vector>

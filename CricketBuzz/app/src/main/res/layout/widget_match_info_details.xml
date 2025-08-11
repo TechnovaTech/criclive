@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/15/24, 1:41 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/15/24, 1:41 AM
+  ~  **********************************************************************/
+  -->
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/match_info_series_card_parent"
+    android:layout_width="match_parent"
+    android:visibility="gone"
+    android:background="@color/primary_bg"
+    android:layout_marginLeft="@dimen/_10sdp"
+    android:layout_marginTop="@dimen/_10sdp"
+    android:layout_marginRight="@dimen/_10sdp"
+    android:layout_height="wrap_content">
+
+    <View
+        android:background="@drawable/all_round_6sdp_transparent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/match_info_series"
+        android:layout_alignBottom="@+id/match_info_series"
+        android:alpha="0.05"/>
+    <View
+        android:background="@drawable/all_round_6sdp_transparent_light"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/match_info_series"
+        android:layout_alignBottom="@+id/match_info_series"
+        android:alpha="1"/>
+    <RelativeLayout
+        android:id="@+id/match_info_series"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:paddingLeft="@dimen/_10sdp"
+            android:paddingTop="@dimen/_8sdp"
+            android:paddingRight="@dimen/_10sdp"
+            android:paddingBottom="@dimen/_8sdp"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="@color/secondary_txt"
+                android:id="@+id/info_txt_date_time"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:text="@string/date_amp_time"
+                android:fontFamily="@font/abc_diatype_medium"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"/>
+            <TextView
+                android:textSize="@dimen/_15ssp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/info_date"
+                android:paddingRight="@dimen/_10sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/dash"
+                android:fontFamily="@font/abc_diatype_bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/info_txt_date_time"/>
+            <View
+                android:id="@+id/view_line_below_info_date"
+                android:background="@color/low_contrast_fg"
+                android:layout_width="match_parent"
+                android:layout_height="0.7dp"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/info_date"/>
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="@color/secondary_txt"
+                android:id="@+id/match_info_txt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:text="@string/match"
+                android:fontFamily="@font/abc_diatype_medium"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/view_line_below_info_date"/>
+            <TextView
+                android:textSize="@dimen/_15ssp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/info_match_number"
+                android:paddingRight="@dimen/_10sdp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/dash"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/abc_diatype_bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/match_info_txt"/>
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="@color/secondary_txt"
+                android:id="@+id/info_venue_text"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_7sdp"
+                android:text="@string/venue"
+                android:fontFamily="@font/abc_diatype_medium"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/info_match_number"/>
+            <TextView
+                android:textSize="@dimen/_15ssp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/info_venue_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/dash"
+                android:fontFamily="@font/abc_diatype_medium"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="@dimen/_10sdp"
+                app:layout_constraintTop_toBottomOf="@+id/info_venue_text"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </RelativeLayout>
+</RelativeLayout>

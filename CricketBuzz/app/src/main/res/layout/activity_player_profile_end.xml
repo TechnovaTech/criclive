@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * Freecode
+  ~  *
+  ~  * Created by Freecodeoffiical on 8/5/25, 3:13 AM
+  ~  * Software Free Code Official
+  ~  * Copyright FreeCode 2025 . All rights reserved.
+  ~  * Last modified 8/5/25, 1:35 AM
+  ~  **********************************************************************/
+  -->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/player_profile_motion_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+        <com.nextzen.cricketbuzz.ui.custom.BaseStatusBar
+            android:id="@+id/base_status_bar"
+            android:background="@color/transparent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/player_profile_background"
+            android:background="#000000"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_300sdp"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <View
+            android:id="@+id/player_profile_light_background"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_300sdp"
+            android:alpha="0.8"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <View
+            android:id="@+id/player_profile_dark_background"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:alpha="1"
+            app:layout_constraintBottom_toTopOf="@+id/player_profile_toolbar_divider"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/player_profile_back_button"
+            android:paddingLeft="@dimen/_13sdp"
+            android:paddingTop="@dimen/_40sdp"
+            android:paddingBottom="@dimen/_10sdp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@drawable/ic_back"
+            tools:ignore="MissingConstraints" />
+
+        <RelativeLayout
+            android:id="@+id/player_image"
+            android:layout_width="@dimen/_80sdp"
+            android:layout_height="@dimen/_90sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            app:layout_constraintBottom_toBottomOf="@+id/player_profile_toolbar_divider"
+            app:layout_constraintEnd_toEndOf="parent">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/player_image_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/player_placeholder"/>
+        </RelativeLayout>
+
+        <TextView
+            android:textSize="@dimen/_18ssp"
+            android:textColor="@color/white"
+            android:id="@+id/player_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:scaleX="1"
+            android:scaleY="1"
+            android:layout_marginStart="@dimen/_17sdp"
+            app:fontFamily="@font/abc_diatype_medium"
+            app:layout_constraintEnd_toStartOf="@+id/player_image"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <TextView
+            android:textSize="@dimen/_18ssp"
+            android:textColor="@color/white"
+            android:id="@+id/player_end_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:alpha="0"
+            android:layout_marginStart="@dimen/_17sdp"
+            app:fontFamily="@font/abc_diatype_medium"
+            app:layout_constraintEnd_toStartOf="@+id/player_image"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/player_profile_back_button"/>
+        <TextView
+            android:textSize="@dimen/_25ssp"
+            android:textColor="@color/white"
+            android:id="@+id/player_surname"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textAllCaps="true"
+            android:layout_marginStart="@dimen/_17sdp"
+            app:fontFamily="@font/rajdhani_bold"
+            app:layout_constraintEnd_toStartOf="@+id/player_image"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/player_name"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/player_team_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginStart="@dimen/_12sdp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/player_end_name">
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:layout_gravity="center_vertical"
+                android:id="@+id/team_image"
+                android:padding="@dimen/_1sdp"
+                android:layout_width="@dimen/_15sdp"
+                android:layout_height="@dimen/_15sdp"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:src="@drawable/placeholder"/>
+            <TextView
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/white"
+                android:layout_gravity="center_vertical"
+                android:id="@+id/team_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:alpha="0.8"
+                android:layout_marginStart="@dimen/_3sdp"
+                app:fontFamily="@font/abc_diatype_regular"/>
+        </LinearLayout>
+        <TextView
+            android:textSize="@dimen/_10ssp"
+            android:textColor="@color/white"
+            android:id="@+id/player_age"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:alpha="0.8"
+            android:layout_marginStart="@dimen/_3sdp"
+            app:fontFamily="@font/abc_diatype_regular"
+            app:layout_constraintBottom_toBottomOf="@+id/player_team_layout"
+            app:layout_constraintStart_toEndOf="@+id/player_team_layout"
+            app:layout_constraintTop_toTopOf="@+id/player_team_layout"/>
+        <View
+            android:id="@+id/player_profile_toolbar_divider"
+            android:background="@color/high_contrast_txt_color"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/_23sdp"
+            android:alpha="0.06"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/player_team_layout"/>
+
+        <LinearLayout
+            android:id="@+id/view_pager_parent"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toTopOf="@+id/bannerAds"
+            app:layout_constraintTop_toBottomOf="@+id/player_profile_toolbar_divider">
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/player_profile_tab_layout"
+                android:clipToPadding="false"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_40sdp"
+                android:paddingStart="@dimen/_8sdp"
+                android:paddingEnd="@dimen/_6sdp"
+                app:layout_constraintTop_toBottomOf="@+id/player_profile_toolbar_divider"
+                app:tabIndicatorColor="@color/tab_indicator_base"
+                app:tabIndicatorFullWidth="false"
+                app:tabMinWidth="0dp"
+                app:tabMode="scrollable"
+                app:tabSelectedTextColor="@color/white"
+                app:tabTextAppearance="@style/GlobalTabTextAppearance"
+                app:tabTextColor="#6efcfcfc"/>
+
+
+            <View
+                android:id="@+id/activity_player_profile_seperator"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:alpha="0.06"
+                android:background="@color/high_contrast_txt_color" />
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/player_profile_viewPager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/primary_bg"
+                android:saveEnabled="false" />
+        </LinearLayout>
+    <com.nextzen.cricketbuzz.ui.custom.BannerAdsViewLayout
+        android:gravity="center"
+        android:layout_gravity="bottom"
+        android:id="@+id/bannerAds"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintHeight_max="@dimen/_100sdp"
+        app:layout_constraintHeight_min="@dimen/_50sdp"
+        app:visibilityMode="ignore"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

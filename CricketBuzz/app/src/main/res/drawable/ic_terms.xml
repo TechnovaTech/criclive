@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Created by Pronab Sen Gupta on 11/12/23, 12:16 AM
+  ~ Software Engineer at Nextzen Limited
+  ~ Copyright CrickTime 2023 . All rights reserved.
+  ~ Last modified 11/12/23, 12:15 AM
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="18.741dp" android:width="13.361dp" android:viewportWidth="13.361" android:viewportHeight="18.741">
+    <path android:fillColor="@color/primary_text" android:pathData="M11.988,1.427L10.5,1.427L10.5,0.645a0.545,0.545 0,1 0,-1.091 0v0.782L7.226,1.427L7.226,0.645a0.545,0.545 0,1 0,-1.091 0v0.782L3.954,1.427L3.954,0.645a0.545,0.545 0,0 0,-1.091 0v0.782L1.372,1.427A1.274,1.274 0,0 0,0.1 2.7L0.1,17.369a1.274,1.274 0,0 0,1.272 1.272L11.988,18.641a1.274,1.274 0,0 0,1.272 -1.272L13.26,2.7A1.274,1.274 0,0 0,11.988 1.427ZM12.17,17.369a0.182,0.182 0,0 1,-0.182 0.182L1.372,17.551a0.182,0.182 0,0 1,-0.182 -0.182L1.19,2.7a0.182,0.182 0,0 1,0.182 -0.182L2.863,2.518L2.863,3.3a0.545,0.545 0,0 0,1.091 0L3.954,2.518L6.135,2.518L6.135,3.3a0.545,0.545 0,1 0,1.091 0L7.226,2.518L9.407,2.518L9.407,3.3a0.545,0.545 0,1 0,1.091 0L10.498,2.518h1.491a0.182,0.182 0,0 1,0.182 0.182Z"
+        android:strokeColor="@color/primary_text" android:strokeWidth="0.2"/>
+    <path android:fillColor="@color/primary_text" android:pathData="M9.952,6.723L3.408,6.723a0.545,0.545 0,0 0,0 1.091L9.952,7.814A0.545,0.545 0,0 0,9.952 6.723Z" android:strokeColor="@color/primary_text" android:strokeWidth="0.2"/>
+    <path android:fillColor="@color/primary_text" android:pathData="M9.952,10.005L3.408,10.005a0.545,0.545 0,0 0,0 1.091L9.952,11.096A0.545,0.545 0,0 0,9.952 10.005Z" android:strokeColor="@color/primary_text" android:strokeWidth="0.2"/>
+    <path android:fillColor="@color/primary_text" android:pathData="M9.952,13.287L3.408,13.287a0.545,0.545 0,0 0,0 1.091L9.952,14.378A0.545,0.545 0,0 0,9.952 13.287Z" android:strokeColor="@color/primary_text" android:strokeWidth="0.2"/>
+</vector>

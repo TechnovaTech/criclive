@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/14/24, 11:25 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/14/24, 11:25 PM
+  ~  **********************************************************************/
+  -->
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/series_card_parent"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_marginLeft="@dimen/_10sdp"
+    android:layout_marginTop="@dimen/_15sdp"
+    android:layout_marginRight="@dimen/_10sdp"
+    android:layout_height="wrap_content">
+
+
+    <View
+        android:background="@drawable/all_round_6sdp_transparent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/series_card_layout"
+        android:layout_alignBottom="@+id/series_card_layout"
+        android:alpha="0.05"/>
+
+    <View
+        android:background="@drawable/all_round_6sdp_transparent_light"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/series_card_layout"
+        android:layout_alignBottom="@+id/series_card_layout"
+        android:alpha="1"/>
+
+    <RelativeLayout
+        android:paddingLeft="@dimen/_10sdp"
+        android:paddingTop="@dimen/_8sdp"
+        android:paddingRight="@dimen/_10sdp"
+        android:paddingBottom="@dimen/_8sdp"
+        android:id="@+id/series_card_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:layout_toEndOf="@+id/series_image_layout">
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textColor="@color/secondary_txt"
+                android:id="@+id/match_no"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/abc_diatype_regular"
+                android:layout_marginStart="@dimen/_13sdp"
+                app:fontFamily="@font/abc_diatype_regular"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"/>
+            <TextView
+                android:textSize="@dimen/_14ssp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/series_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_below="@+id/match_no"
+                android:layout_toStartOf="@+id/_arrow"
+                android:layout_alignParentStart="true"
+                app:fontFamily="@font/abc_diatype_bold"
+                app:layout_constrainedWidth="true"
+                app:layout_constraintEnd_toStartOf="@+id/_arrow"
+                app:layout_constraintHorizontal_bias="0"
+                app:layout_constraintHorizontal_chainStyle="packed"
+                app:layout_constraintStart_toStartOf="@+id/match_no"
+                app:layout_constraintTop_toBottomOf="@+id/match_no"/>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/_arrow"
+                android:layout_width="@dimen/_15sdp"
+                android:layout_height="0dp"
+                app:layout_constraintBottom_toBottomOf="@+id/series_name"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/series_name"
+                app:layout_constraintTop_toTopOf="@+id/series_name"
+                app:srcCompat="@drawable/ic_arrow_right"
+                app:tint="@color/text_cta_color"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout
+            android:id="@+id/series_image_layout"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:layout_marginBottom="@dimen/_7sdp"
+            android:layout_width="@dimen/_48sdp"
+            android:layout_height="@dimen/_53sdp"
+            android:backgroundTint="@color/low_contrast_fg"
+            android:background="@drawable/all_rounded_4sdp_ce_primary_fg_alpha0_6"
+            android:layout_alignParentStart="true">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/series_image"
+                android:layout_gravity="center"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:src="@drawable/placeholder"/>
+
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

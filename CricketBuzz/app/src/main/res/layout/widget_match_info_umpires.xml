@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/15/24, 1:49 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/15/24, 1:49 AM
+  ~  **********************************************************************/
+  -->
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/match_info_umpire_parent"
+    android:layout_width="match_parent"
+    android:visibility="gone"
+    android:background="@color/primary_bg"
+    android:layout_marginLeft="@dimen/_10sdp"
+    android:layout_marginTop="@dimen/_20sdp"
+    android:layout_marginRight="@dimen/_10sdp"
+    android:layout_height="wrap_content">
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/match_info_series"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:textSize="@dimen/_14ssp"
+            android:textColor="@color/primary_text"
+            android:text="Officials"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:fontFamily="@font/abc_diatype_bold"/>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <View
+                android:background="@drawable/all_round_6sdp_transparent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/match_info_umpire_layout"
+                android:layout_alignBottom="@+id/match_info_umpire_layout"
+                android:alpha="0.05"/>
+            <View
+                android:background="@drawable/all_round_6sdp_transparent_light"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/match_info_umpire_layout"
+                android:layout_alignBottom="@+id/match_info_umpire_layout"
+                android:alpha="1"/>
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/match_info_umpire_layout">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:id="@+id/match_info_umpire_umpire_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:textSize="@dimen/_13sdp"
+                        android:textColor="@color/secondary_txt"
+                        android:id="@+id/match_info_umpire_umpire_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_13sdp"
+                        android:text="@string/umpire"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        app:fontFamily="@font/abc_diatype_regular"/>
+                    <TextView
+                        android:textSize="@dimen/_14ssp"
+                        android:textColor="@color/primary_text"
+                        android:id="@+id/match_info_umpire_umpire_names"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:layout_marginBottom="@dimen/_13sdp"
+                        android:text="-"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        app:fontFamily="@font/abc_diatype_medium"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:id="@+id/match_info_umpire_third_umpire_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <View
+                        android:id="@+id/match_info_umpire_umpire_sep"
+                        android:background="@color/low_contrast_fg"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:layout_marginLeft="@dimen/_13sdp"
+                        android:layout_marginRight="@dimen/_13sdp"/>
+                    <TextView
+                        android:textSize="@dimen/_10sdp"
+                        android:textColor="@color/secondary_txt"
+                        android:id="@+id/match_info_umpire_third_umpire_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_13sdp"
+                        android:text="@string/third_umpire"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        app:fontFamily="@font/abc_diatype_regular"/>
+                    <TextView
+                        android:textSize="@dimen/_14ssp"
+                        android:textColor="@color/primary_text"
+                        android:id="@+id/match_info_umpire_third_umpire_names"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:layout_marginBottom="@dimen/_13sdp"
+                        android:text="-"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        app:fontFamily="@font/abc_diatype_bold"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:id="@+id/match_info_umpire_referee_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <View
+                        android:id="@+id/match_info_umpire_third_umpire_sep"
+                        android:background="@color/low_contrast_fg"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_1sdp"
+                        android:layout_marginLeft="@dimen/_13sdp"
+                        android:layout_marginRight="@dimen/_13sdp"/>
+                    <TextView
+                        android:textSize="@dimen/_13ssp"
+                        android:textColor="@color/secondary_txt"
+                        android:id="@+id/match_info_umpire_referee_label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_13sdp"
+                        android:text="@string/referee"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        app:fontFamily="@font/abc_diatype_regular"/>
+                    <TextView
+                        android:textSize="@dimen/_14ssp"
+                        android:textColor="@color/primary_text"
+                        android:id="@+id/match_info_umpire_referee_names"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_4sdp"
+                        android:layout_marginBottom="@dimen/_13sdp"
+                        android:text="-"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        app:fontFamily="@font/abc_diatype_bold"/>
+                </LinearLayout>
+            </LinearLayout>
+
+        </RelativeLayout>
+
+    </LinearLayout>
+</RelativeLayout>

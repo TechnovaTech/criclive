@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 9/4/24, 1:30 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 9/4/24, 1:30 AM
+  ~  **********************************************************************/
+  -->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:theme="@style/Theme.AppCompat"
+        android:id="@+id/close_circle"
+        android:layout_width="@dimen/floating_close_size"
+        android:layout_height="@dimen/floating_close_size"
+        app:backgroundTint="#aa0000"
+        app:fabCustomSize="@dimen/floating_close_size"
+        app:srcCompat="@drawable/ic_close_black_24dp"
+        app:tint="@color/white"
+        app:useCompatPadding="true"/>
+</LinearLayout>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 10/4/24, 9:43 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 10/4/24, 9:43 PM
+  ~  **********************************************************************/
+  -->
+
+<RelativeLayout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/transparent"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/top_round_dialog_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="center"
+            android:layout_width="@dimen/_27sdp"
+            android:layout_height="@dimen/_3sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:alpha="0.2"
+            app:srcCompat="@drawable/round_button_bg"/>
+        <TextView
+            android:textSize="@dimen/_14ssp"
+            android:textColor="@color/primary_text"
+            android:id="@+id/dialog_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_26sdp"
+            android:text="@string/unlock_pin_score"
+            android:fontFamily="@font/abc_diatype_medium"
+            android:layout_marginStart="@dimen/_19sdp"
+            app:fontFamily="@font/abc_diatype_medium"/>
+        <View
+            android:background="@color/secondary_fg"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_2sdp"
+            android:layout_marginTop="@dimen/_12sdp"/>
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:id="@+id/free_pin_score_timer_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textSize="@dimen/_16ssp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/dialog_free_pin_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_26sdp"
+                android:text="Get free Pin Score for next 15 Minutes"
+                android:textAlignment="center"
+                app:fontFamily="@font/abc_diatype_medium"/>
+            <LinearLayout
+                android:gravity="center"
+                android:id="@+id/dialog_count_down_text_layout"
+                android:background="@drawable/only_stroke_white_4per_4sdp"
+                android:backgroundTint="@color/ce_cta_dark"
+                android:paddingLeft="@dimen/_17sdp"
+                android:paddingTop="@dimen/_10sdp"
+                android:paddingRight="@dimen/_17sdp"
+                android:paddingBottom="@dimen/_10sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:layout_marginBottom="@dimen/_60sdp">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/element_live_match_pin_button_ad_circle"
+                    android:layout_width="@dimen/_14sdp"
+                    android:layout_height="@dimen/_14sdp"
+                    android:tint="@color/white"
+                    app:srcCompat="@drawable/ic_ad_video_circle"/>
+                <TextView
+                    android:textSize="@dimen/_15ssp"
+                    android:textColor="@color/white"
+                    android:id="@+id/dialog_count_down_text_view_ad"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_6sdp"
+                    android:text="@string/watch_ad_to_unlock_in_5s"
+                    app:fontFamily="@font/abc_diatype_medium"/>
+            </LinearLayout>
+        </LinearLayout>
+        <com.airbnb.lottie.LottieAnimationView
+            android:layout_gravity="center"
+            android:id="@+id/free_pin_score_loading_animation_view"
+            android:visibility="gone"
+            android:layout_width="@dimen/_36sdp"
+            android:layout_height="@dimen/_18sdp"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:layout_marginBottom="@dimen/_60sdp"
+            app:lottie_autoPlay="true"
+            app:lottie_rawRes="@raw/ball_loading"
+            app:lottie_repeatCount="5"/>
+    </LinearLayout>
+    <TextView
+        android:textSize="@dimen/_13ssp"
+        android:textColor="@color/primary_text"
+        android:id="@+id/dialog_countdown_close_button"
+        android:paddingLeft="@dimen/_20sdp"
+        android:paddingTop="@dimen/_20sdp"
+        android:paddingRight="@dimen/_20sdp"
+        android:paddingBottom="@dimen/_10sdp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/close"
+        android:layout_alignParentRight="true"
+        android:fontFamily="@font/abc_diatype_medium"
+        android:paddingStart="@dimen/_20sdp"
+        android:paddingEnd="@dimen/_20sdp"
+        android:layout_alignParentEnd="true"
+        app:fontFamily="@font/abc_diatype_medium"/>
+</RelativeLayout>

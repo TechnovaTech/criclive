@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ /**********************************************************************
+ ~  * Freecode
+  ~  *
+  ~  * Created by Freecodeoffiical on 8/5/25, 3:13 AM
+  ~  * Software Free Code Official
+  ~  * Copyright FreeCode 2025 . All rights reserved.
+  ~  * Last modified 8/5/25, 1:35 AM
+  ~  **********************************************************************/
+  -->
+
+<resources>
+    <color name="statusBarColor">#FF6200EE</color> <!-- Light mode color -->
+    <color name="primary_bg">#f7f7f7</color>
+    <color name="low_contrast_fg">#ebeced</color>
+    <color name="low_contrast_fg_batting">#ebeced</color>
+
+    <color name="primary_text">#000000</color>
+    <color name="secondary_txt">#707070</color>
+    <color name="tabSelectedTextColor">#001524</color>
+    <color name="transparent">#00FFFFFF</color>
+    <color name="tab_text_off">#b2b2b2</color>
+    <color name="tab_indicator_base">#ff7575</color>
+    <color name="tab_selected">#0a4270</color>
+    <color name="blue">#2196F3</color>
+    <color name="switch_track_bg">@color/white</color>
+    <color name="live_team_score">#FF5656</color>
+    <color name="grey">#9E9E9E</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="whiteDayNight">#000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="high_contrast_txt_color">#fcfcfc</color>
+    <color name="red">#F81100</color>
+    <color name="team_1">#4CAF50</color>
+    <color name="team_2">#FF9800</color>
+    <color name="primary_color">#FFFFFF</color>
+    <color name="colorTextGray8E">#ff8e8f9a</color>
+    <color name="item_match_type_venue">#FF9800</color>
+    <color name="paletteDayRed">#FF5722</color>
+    <color name="primary_fg">#ffffff</color>
+    <color name="next_button_bg">#33ffffff</color>
+    <color name="top_nav_bar">#0f1f2e</color>
+    <color name="ce_cta_dark">#0a4270</color>
+    <color name="text_cta_color">#1860a6</color>
+    <color name="widget_match_info_bg">#FFFFFF</color>
+    <color name="widget_match_info_bg_light">#FFFFFF</color>
+    <color name="live_match_bg">#0f1f2e</color>
+    <color name="series_live_status_color">#00a744</color>
+    <color name="series_live_status_color_bg">#e5f6ec</color>
+    <color name="primary_bg_dark">#090c0f</color>
+    <color name="highlight_ac2">#9e6105</color>
+    <color name="series_upcoming_status_color">#f88c10</color>
+    <color name="series_upcoming_status_color_bg">#fff3e6</color>
+    <color name="series_finished_status_color">#ed2b40</color>
+    <color name="series_finished_status_color_bg">#fde9eb</color>
+    <color name="series_finished_status_color_asag">#fde9eb</color>
+    <color name="low_contrast_2">#f5f6f7</color>
+    <color name="primary_bg_player">#f2ffffff</color>
+    <color name="secondary_fg_player">#b3ffffff</color>
+    <color name="secondary_fg">#f9f9f9</color>
+
+    <color name="primary_recent_ball_text">#000000</color>
+    <color name="primary_recent_ball">#ffffff</color>
+    <color name="primary_recent_ball_solid">#e5e5e5</color>
+    <color name="primary_fg_dark">#151d24</color>
+    <color name="top_status_bar_root">#0f1f2e</color>
+
+    <color name="top_status_bar">#00FFFFFF</color>
+
+</resources>

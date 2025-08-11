@@ -1,0 +1,18 @@
+/*
+ * *********************************************************************
+ *  * CrickTime
+ *  *
+ *  * Created by Pronab Sen Gupta on 8/7/24, 3:13 AM
+ *  * Software Engineer at Nextzen Limited
+ *  * Copyright CrickTime 2024 . All rights reserved.
+ *  * Last modified 8/7/24, 2:37 AM
+ *  *********************************************************************
+ */
+
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+plugins {
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.jetbrains.kotlin.android) apply false
+    alias(libs.plugins.google.gsm) apply false
+    alias(libs.plugins.google.crashlytics) apply false
+}

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/18/24, 10:15 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/18/24, 10:15 PM
+  ~  **********************************************************************/
+  -->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/primary_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <include
+        android:id="@+id/player_header"
+        layout="@layout/item_scorecard_bowler_header"/>
+
+
+    <LinearLayout
+        android:visibility="visible"
+        android:orientation="vertical"
+        android:id="@+id/player_container"
+        android:background="@color/primary_fg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:paddingTop="@dimen/_13sdp"
+            android:paddingBottom="@dimen/_13sdp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingStart="@dimen/_13sdp"
+            android:paddingEnd="@dimen/_13sdp">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/player_name_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="5.2">
+                <TextView
+                    android:textSize="@dimen/_14ssp"
+                    android:textColor="@color/primary_text"
+                    android:ellipsize="end"
+                    android:id="@+id/player_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="1"
+                    android:text="Shakib Al Hasan"
+                    android:fontFamily="@font/abc_diatype_bold"
+                    app:fontFamily="@font/abc_diatype_bold"
+                    app:layout_constrainedWidth="true"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@+id/player_bat_icon"
+                    app:layout_constraintHorizontal_bias="0"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/player_bat_icon"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_6sdp"
+                    app:layout_constrainedWidth="true"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@+id/player_bat_impact"
+                    app:layout_constraintHorizontal_bias="0"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintStart_toEndOf="@+id/player_name"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:srcCompat="@drawable/ic_cricket_bat"/>
+                <TextView
+                    android:textSize="@dimen/_9ssp"
+                    android:textColor="@color/white"
+                    android:id="@+id/player_bat_impact"
+                    android:background="@drawable/red_circle"
+                    android:paddingLeft="@dimen/_2sdp"
+                    android:paddingTop="@dimen/_1sdp"
+                    android:paddingRight="@dimen/_2sdp"
+                    android:paddingBottom="@dimen/_1sdp"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/_18ssp"
+                    android:layout_height="@dimen/_18ssp"
+                    android:text="Im"
+                    android:gravity="center"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:backgroundTint="@color/series_live_status_color"
+                    app:fontFamily="@font/abc_diatype_medium_italic"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/player_bat_icon"
+                    app:layout_constraintTop_toTopOf="parent"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <TextView
+                android:textSize="@dimen/_17ssp"
+                android:textColor="@color/primary_text"
+                android:gravity="end|center_vertical"
+                android:id="@+id/runs_overs"
+                android:layout_width="0dp"
+                android:text="125"
+                android:layout_height="match_parent"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:fontFamily="@font/rajdhani_bold"
+                app:fontFamily="@font/rajdhani_bold"/>
+            <TextView
+                android:textSize="@dimen/_14ssp"
+                android:textColor="@color/primary_text"
+                android:gravity="end|center_vertical"
+                android:id="@+id/balls_maidens"
+                android:layout_width="0dp"
+                android:text="125"
+                android:layout_height="match_parent"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:alpha="0.7"
+                android:fontFamily="@font/abc_diatype_regular"
+                app:fontFamily="@font/abc_diatype_regular"/>
+            <TextView
+                android:textSize="@dimen/_14ssp"
+                android:textColor="@color/primary_text"
+                android:gravity="end|center_vertical"
+                android:id="@+id/fours_runs"
+                android:layout_width="0dp"
+                android:text="12"
+                android:layout_height="match_parent"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:alpha="0.7"
+                android:fontFamily="@font/abc_diatype_regular"
+                app:fontFamily="@font/abc_diatype_regular"/>
+            <TextView
+                android:textSize="@dimen/_14ssp"
+                android:textColor="@color/primary_text"
+                android:gravity="end|center_vertical"
+                android:id="@+id/sixes_wickets"
+                android:layout_width="0dp"
+                android:text="9"
+                android:layout_height="match_parent"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                android:alpha="0.7"
+                android:fontFamily="@font/abc_diatype_regular"
+                app:fontFamily="@font/abc_diatype_regular"/>
+            <TextView
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/primary_text"
+                android:gravity="end|center_vertical"
+                android:id="@+id/strikerate_economy"
+                android:layout_width="0dp"
+                android:text="125.88"
+                android:layout_height="match_parent"
+                android:includeFontPadding="false"
+                android:layout_weight="1.5"
+                android:alpha="0.7"
+                android:fontFamily="@font/abc_diatype_regular"
+                app:fontFamily="@font/abc_diatype_regular"/>
+        </LinearLayout>
+
+        <View
+            android:id="@+id/separator"
+            android:background="@color/low_contrast_fg_batting"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/transparent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_marginBottom="@dimen/_5sdp"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content">
+
+        <View
+            android:background="@drawable/all_round_6sdp_transparent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/nativeBanner2"
+            android:layout_alignBottom="@+id/nativeBanner2"
+            android:alpha="0.05"/>
+        <View
+            android:background="@drawable/all_round_6sdp_transparent_light"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/nativeBanner2"
+            android:layout_alignBottom="@+id/nativeBanner2"
+            android:alpha="1"/>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/nativeBanner2">
+
+            <com.nextzen.cricketbuzz.ui.custom.FacebookNativeBannerAdView
+                android:layout_marginTop="-5dp"
+                android:id="@+id/nativeAdsBanner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.nextzen.cricketbuzz.ui.custom.AdMobNativeBannerAdsView
+                android:layout_marginTop="-5dp"
+                android:id="@+id/adMobNativeAdsBanner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </RelativeLayout>
+    </RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * Freecode
+  ~  *
+  ~  * Created by Freecodeoffiical on 8/5/25, 3:13 AM
+  ~  * Software Free Code Official
+  ~  * Copyright FreeCode 2025 . All rights reserved.
+  ~  * Last modified 8/5/25, 1:35 AM
+  ~  **********************************************************************/
+  -->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/primary_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/appBarLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/transparent"
+            app:elevation="0dp">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/teams_upcoming_bar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:contentInsetStart="0dp">
+
+                <include
+                    android:id="@+id/pot_toolbar"
+                    layout="@layout/series_stats_toolbar_varient" />
+            </androidx.appcompat.widget.Toolbar>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.google.android.material.tabs.TabLayout
+                    android:id="@+id/tab_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_42sdp"
+                    android:background="@color/primary_bg"
+                    android:clipToPadding="false"
+                    android:elevation="0dp"
+                    android:paddingStart="@dimen/_8sdp"
+                    android:paddingEnd="@dimen/_6sdp"
+                    android:textSize="@dimen/_16ssp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:tabIndicatorAnimationMode="linear"
+                    app:tabIndicatorColor="@color/tab_indicator_base"
+                    app:tabIndicatorFullWidth="false"
+                    app:tabMinWidth="0dp"
+                    app:tabMode="scrollable"
+                    app:tabSelectedTextColor="@color/primary_text"
+                    app:tabTextAppearance="@style/GlobalTabTextAppearance"
+                    app:tabTextColor="@color/tab_text_off" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_1sdp"
+                    android:background="@color/low_contrast_fg" />
+            </LinearLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+
+
+        <com.nextzen.cricketbuzz.ui.custom.NestedScrollableHost
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/_4sdp"
+            android:paddingBottom="@dimen/_10sdp"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/activity_viewpager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:saveEnabled="false"
+                app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+        </com.nextzen.cricketbuzz.ui.custom.NestedScrollableHost>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <com.nextzen.cricketbuzz.ui.custom.BannerAdsViewLayout
+        android:id="@+id/bannerAds"
+        android:gravity="center"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

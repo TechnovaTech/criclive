@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/20/24, 2:30 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/20/24, 2:30 AM
+  ~  **********************************************************************/
+  -->
+
+<selector  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:state_selected="true"
+        android:drawable="@drawable/swipeable_home_dots_selected"/>
+    <item android:drawable="@drawable/swipeable_home_dots_unselected"/>
+</selector>

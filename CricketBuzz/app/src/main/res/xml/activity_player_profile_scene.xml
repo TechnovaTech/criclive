@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ /**********************************************************************
+  ~  * Freecode
+  ~  *
+  ~  * Created by Freecodeoffiical on 8/5/25, 3:13 AM
+  ~  * Software Free Code Official
+  ~  * Copyright FreeCode 2025 . All rights reserved.
+  ~  * Last modified 8/5/25, 1:35 AM
+  ~  **********************************************************************/
+  -->
+<MotionScene  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:motion="http://schemas.android.com/apk/res-auto">
+    <Transition
+        motion:constraintSetEnd="@layout/activity_player_profile_end"
+        motion:constraintSetStart="@layout/activity_player_profile"
+        motion:duration="500"
+        motion:motionInterpolator="linear">
+        <OnSwipe
+            motion:dragDirection="dragUp"
+            motion:moveWhenScrollAtTop="true"
+            motion:touchAnchorId="@+id/view_pager_parent"
+            motion:touchAnchorSide="top"/>
+        <KeyFrameSet>
+            <KeyAttribute
+                android:alpha="0"
+                motion:framePosition="0"
+                motion:motionTarget="@+id/player_end_name"/>
+            <KeyAttribute
+                android:alpha="0"
+                motion:framePosition="90"
+                motion:motionTarget="@+id/player_end_name"/>
+            <KeyAttribute
+                android:alpha="0.9"
+                motion:framePosition="100"
+                motion:motionTarget="@+id/player_end_name"/>
+            <KeyAttribute
+                android:alpha="0.9"
+                motion:framePosition="0"
+                motion:motionTarget="@+id/player_name"/>
+            <KeyAttribute
+                android:alpha="0"
+                motion:framePosition="90"
+                motion:motionTarget="@+id/player_name"/>
+            <KeyAttribute
+                android:alpha="0"
+                motion:framePosition="100"
+                motion:motionTarget="@+id/player_name"/>
+            <KeyAttribute
+                android:alpha="0.9"
+                motion:framePosition="0"
+                motion:motionTarget="@+id/player_surname"/>
+            <KeyAttribute
+                android:alpha="0"
+                motion:framePosition="90"
+                motion:motionTarget="@+id/player_surname"/>
+            <KeyAttribute
+                android:alpha="0"
+                motion:framePosition="100"
+                motion:motionTarget="@+id/player_surname"/>
+        </KeyFrameSet>
+    </Transition>
+</MotionScene>
+

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 9/2/24, 5:21 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 9/2/24, 5:21 PM
+  ~  **********************************************************************/
+  -->
+
+<defaults>
+    <entry>
+        <key>bannerAdsId</key>
+        <value>123</value>
+    </entry>
+    <entry>
+        <key>interstitialAdsId</key>
+        <value>123</value>
+    </entry>
+    <entry>
+        <key>nativeAdsId</key>
+        <value>123</value>
+    </entry>
+    <entry>
+        <key>nativeBannerAdsId</key>
+        <value>123</value>
+    </entry>
+    <entry>
+        <key>instagram_url</key>
+        <value>https://google.com</value>
+    </entry>
+    <entry>
+        <key>sportsApiKey</key>
+        <value>123</value>
+    </entry>
+    <entry>
+        <key>isShowInterstitialAds</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>adsNetworkType</key>
+        <value>AdMob</value>
+    </entry>
+    <entry>
+        <key>update_message</key>
+        <value>New Update Available!</value>
+    </entry>
+    <entry>
+        <key>sportsApiUrl</key>
+        <value>https://google.com/</value>
+    </entry>
+    <entry>
+        <key>isShowNativeBannerAds</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>share_app_text</key>
+        <value>Download App from Playstore Now!</value>
+    </entry>
+    <entry>
+        <key>current_app_version</key>
+        <value>0</value>
+    </entry>
+    <entry>
+        <key>base_url</key>
+        <value>https://google.com/</value>
+    </entry>
+    <entry>
+        <key>api_key</key>
+        <value>###</value>
+    </entry>
+    <entry>
+        <key>isShowInterstitialAdsOnPin</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>privacy_policy</key>
+        <value>https://google.com</value>
+    </entry>
+    <entry>
+        <key>isShowInterstitialAdsToSeriesDetail</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>isShowNativeAds</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>about_us_url</key>
+        <value>https://google.com</value>
+    </entry>
+    <entry>
+        <key>force_update</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>isShowBannerAds</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>facebook_url</key>
+        <value>https://google.com</value>
+    </entry>
+    <entry>
+        <key>terms_condition</key>
+        <value>https://google.com</value>
+    </entry>
+    <entry>
+        <key>isShowInterstitialAdsToMatchDetails</key>
+        <value>true</value>
+    </entry>
+</defaults>

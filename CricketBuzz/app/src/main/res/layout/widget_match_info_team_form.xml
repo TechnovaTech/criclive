@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/15/24, 1:49 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/15/24, 1:49 AM
+  ~  **********************************************************************/
+  -->
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/match_info_team_form_parent"
+    android:layout_width="match_parent"
+    android:visibility="gone"
+    android:background="@color/primary_bg"
+    android:layout_marginLeft="@dimen/_10sdp"
+    android:layout_marginTop="@dimen/_20sdp"
+    android:layout_marginRight="@dimen/_10sdp"
+    android:layout_height="wrap_content">
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/match_info_series"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:textSize="@dimen/_14ssp"
+            android:textColor="@color/primary_text"
+            android:text="Recent Team Form"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:fontFamily="@font/abc_diatype_bold"/>
+
+
+        <RelativeLayout
+            android:id="@+id/info_team1_playing_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <View
+                android:background="@drawable/all_round_6sdp_transparent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/homeTeamLayout"
+                android:layout_alignBottom="@+id/homeTeamLayout"
+                android:alpha="0.05"/>
+            <View
+                android:background="@drawable/all_round_6sdp_transparent_light"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/homeTeamLayout"
+                android:layout_alignBottom="@+id/homeTeamLayout"
+                android:alpha="1"/>
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/homeTeamLayout">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/match_info_team1_flag"
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginBottom="@dimen/_15sdp"
+                    android:layout_marginStart="@dimen/_13sdp"
+                    android:src="@drawable/placeholder"/>
+
+                <TextView
+                    android:textSize="@dimen/_15ssp"
+                    android:textColor="@color/primary_text"
+                    android:id="@+id/info_team1_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginBottom="@dimen/_15sdp"
+                    android:layout_toRightOf="@+id/match_info_team1_flag"
+                    android:fontFamily="@font/abc_diatype_bold"
+                    android:layout_marginStart="@dimen/_10sdp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:orientation="horizontal"
+                    android:layout_toStartOf="@+id/info_icon_down"
+                    android:id="@+id/recent_form_team_recycler1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:itemCount="1"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginBottom="@dimen/_15sdp"
+                    tools:listitem="@layout/item_match_info_team_recent_performance"
+                    android:layout_marginStart="@dimen/_13sdp"
+                    app:flow_horizontalAlign="end"/>
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/info_icon_down"
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginBottom="@dimen/_15sdp"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:tint="@color/primary_text"
+                    android:layout_alignParentRight="true"
+                    android:alpha="0.5"
+                    android:rotation="90"
+                    app:srcCompat="@drawable/ic_arrow_right_16dp"/>
+                <View
+                    android:id="@+id/info_view_line1"
+                    android:background="@color/low_contrast_fg"
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_marginLeft="@dimen/_10sdp"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:layout_below="@+id/info_team1_name"/>
+                <TextView
+                    android:textSize="@dimen/_10sdp"
+                    android:textColor="@color/black"
+                    android:id="@+id/info_team1_playing_not_available_text"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_7sdp"
+                    android:layout_marginBottom="@dimen/_5sdp"
+                    android:text="@string/not_available"
+                    android:layout_below="@+id/info_view_line1"
+                    android:layout_centerInParent="true"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/info_team_recycler1"
+                    android:visibility="gone"
+                    tools:itemCount="5"
+                    tools:listitem="@layout/item_team_recent_form_match_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_7sdp"
+                    android:layout_below="@+id/info_view_line1"/>
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_marginTop="@dimen/_10sdp"
+            android:id="@+id/info_team2_playing_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <View
+                android:background="@drawable/all_round_6sdp_transparent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/awayTeamLayout"
+                android:layout_alignBottom="@+id/awayTeamLayout"
+                android:alpha="0.05"/>
+            <View
+                android:background="@drawable/all_round_6sdp_transparent_light"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/awayTeamLayout"
+                android:layout_alignBottom="@+id/awayTeamLayout"
+                android:alpha="1"/>
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/awayTeamLayout">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/match_info_team2_flag"
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginBottom="@dimen/_15sdp"
+                    android:layout_marginStart="@dimen/_13sdp"
+                    android:src="@drawable/placeholder"/>
+
+                <TextView
+                    android:textSize="@dimen/_15ssp"
+                    android:textColor="@color/primary_text"
+                    android:id="@+id/info_team2_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginBottom="@dimen/_15sdp"
+                    android:layout_toRightOf="@+id/match_info_team2_flag"
+                    android:fontFamily="@font/abc_diatype_bold"
+                    android:layout_marginStart="@dimen/_10sdp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:orientation="horizontal"
+                    android:layout_toStartOf="@+id/info_icon_down2"
+                    android:id="@+id/recent_form_team_recycler2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:itemCount="1"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginBottom="@dimen/_15sdp"
+                    tools:listitem="@layout/item_match_info_team_recent_performance"
+                    android:layout_marginStart="@dimen/_13sdp"
+                    app:flow_horizontalAlign="end"/>
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/info_icon_down2"
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:layout_marginBottom="@dimen/_15sdp"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:tint="@color/primary_text"
+                    android:layout_alignParentRight="true"
+                    android:alpha="0.5"
+                    android:rotation="90"
+                    app:srcCompat="@drawable/ic_arrow_right_16dp"/>
+                <View
+                    android:id="@+id/info_view_line2"
+                    android:background="@color/low_contrast_fg"
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_marginLeft="@dimen/_10sdp"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:layout_below="@+id/info_team2_name"/>
+                <TextView
+                    android:textSize="@dimen/_10sdp"
+                    android:textColor="@color/black"
+                    android:id="@+id/info_team2_playing_not_available_text"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_7sdp"
+                    android:layout_marginBottom="@dimen/_5sdp"
+                    android:text="@string/not_available"
+                    android:layout_below="@+id/info_view_line2"
+                    android:layout_centerInParent="true"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/info_team_recycler2"
+                    android:visibility="gone"
+                    tools:itemCount="5"
+                    tools:listitem="@layout/item_team_recent_form_match_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_7sdp"
+                    android:layout_below="@+id/info_view_line2"/>
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

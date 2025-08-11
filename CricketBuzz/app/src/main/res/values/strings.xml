@@ -1,0 +1,87 @@
+<!--
+  ~ /**********************************************************************
+  ~  * Freecode
+  ~  *
+  ~  * Created by Freecodeoffiical on 8/5/25, 3:13 AM
+  ~  * Software Free Code Official
+  ~  * Copyright FreeCode 2025 . All rights reserved.
+  ~  * Last modified 8/5/25, 1:35 AM
+  ~  **********************************************************************/
+  -->
+
+<resources>
+    <string name="app_name">CrickTime</string>
+    <string name="home">Home</string>
+    <string name="series">Series</string>
+    <string name="news">News</string>
+    <string name="more">More</string>
+    <string name="matches">Matches</string>
+    <string name="no_internet">No internet connection</string>
+    <string name="server_down">Server Down</string>
+    <string name="live">Live</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="finished">Finished</string>
+    <string name="dot_center">·</string>
+    <string name="see_all">See All</string>
+    <string name="browse">Browse</string>
+    <string name="icc_men_s_rankings">Icc Men\'s Rankings</string>
+    <string name="icc_women_s_rankings">Icc Women\'s Rankings</string>
+    <string name="dark">Dark</string>
+    <string name="light">Light</string>
+    <string name="use_device_settings">User Device Settings</string>
+    <string name="all_series">All Series</string>
+    <string name="rank">Rank</string>
+    <string name="team">Team</string>
+    <string name="pts">Pts</string>
+    <string name="days">Days</string>
+    <string name="day">day</string>
+    <string name="hour">hour</string>
+    <string name="hours">hours</string>
+    <string name="info_not_available">Info not available!</string>
+    <string name="not_available">Not available</string>
+    <string name="dash">-</string>
+    <string name="date_amp_time"><![CDATA[Date & Time]]></string>
+    <string name="match">Match</string>
+    <string name="venue">Venue</string>
+    <string name="close">Close</string>
+    <string name="matches_played">Matches Played</string>
+    <string name="win">Win</string>
+    <string name="average_score">Average Score</string>
+    <string name="highest_score">Highest Score</string>
+    <string name="lowest_score">Lowest Score</string>
+    <string name="umpire">Umpire</string>
+    <string name="referee">Referee</string>
+    <string name="third_umpire">Third Umpire</string>
+    <string name="score_tied">Score Tied</string>
+    <string name="_1st_innings">1st Innings</string>
+    <string name="out_caps">OUT!</string>
+    <string name="scorecard_not_available">Scorecard not available!</string>
+    <string name="batter">Batter</string>
+    <string name="bowler">Bowler</string>
+    <string name="batsman">Batsman</string>
+    <string name="worm_graph">Worm Graph</string>
+    <string name="Runs">Runs</string>
+    <string name="ov">Ov</string>
+    <string name="full_screen_with_arrow">Full Screen</string>
+    <string name="rr_graph">Run Rate Graph</string>
+    <string name="top_stories">Top Stories</string>
+    <string name="view_all">View All</string>
+    <string name="avg_innings_score">Avg. innings score</string>
+    <string name="avg_1st_innings">Avg. 1st Innings</string>
+    <string name="avg_2nd_innings">Avg. 2nd Innings</string>
+    <string name="bowl_first_win">Bowl first Win</string>
+    <string name="bat_first_win">Bat first Win</string>
+    <string name="draw">Draw</string>
+    <string name="realtime_win_percentage">Realtime Win %</string>
+    <string name="advertisement">Advertisement</string>
+    <string name="get_premium">Get Premium</string>
+    <string name="premium">Premium</string>
+    <string name="enjoy_live_scores_while_multitasking">Enjoy LIVE Scores while multitasking</string>
+    <string name="allow_cricktime_to_display_nover_other_apps">Allow CrickTime to display\nover other Apps</string>
+    <string name="not_now">Not Now</string>
+    <string name="unlock_pin_score">Unlock Pin Score</string>
+    <string name="watch_ad_to_unlock_in_5s">Watch Ad to unlock in 5s</string>
+
+    <string name="share_content"><![CDATA[Hey! Check out our Cricket App. \n\nIt\'s a must have application for any cricket fan as it covers all major tournaments & series with Live Scores in most unique & entertaining way.\n\nTo download it, tap here: \nhttps://play.google.com/store/apps/details?id=]]></string>
+
+</resources>

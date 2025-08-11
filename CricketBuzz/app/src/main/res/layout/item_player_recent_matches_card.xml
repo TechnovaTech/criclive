@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/13/24, 3:23 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/13/24, 3:23 AM
+  ~  **********************************************************************/
+  -->
+
+
+<LinearLayout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:visibility="gone"
+        android:orientation="vertical"
+        android:id="@+id/cardItemTop"
+        android:background="@drawable/top_rounded_primary_7sdp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="5dp"
+            android:paddingTop="5dp"
+            android:paddingEnd="5dp"
+            android:paddingBottom="3dp"
+            android:weightSum="2">
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="0.6"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/removeSpacing"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/abc_diatype_regular"
+                    android:maxLines="1"
+                    android:text="Match"
+                    android:textAlignment="center"
+                    app:textAllCaps="false" />
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1.4"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:weightSum="3">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/removeSpacing"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.1"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/abc_diatype_regular"
+                    android:text="Batting"
+                    android:textAlignment="center" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/removeSpacing"
+                    android:layout_width="0dp"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.1"
+                    android:fontFamily="@font/abc_diatype_regular"
+                    android:text="Bowling"
+                    android:textAlignment="center" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/removeSpacing"
+                    android:layout_width="0dp"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.8"
+                    android:fontFamily="@font/abc_diatype_regular"
+                    android:text="Date"
+                    android:textAlignment="center"
+                    app:textAllCaps="false" />
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <View
+            android:background="@color/low_contrast_2"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"/>
+    </LinearLayout>
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/cardItem"
+        android:visibility="gone"
+        android:background="@color/primary_fg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:weightSum="2"
+            android:paddingTop="@dimen/_18sdp"
+            android:paddingBottom="@dimen/_18sdp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_weight="0.6"
+                android:layout_width="0dp"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/removeSpacing"
+                    android:id="@+id/opposition"
+                    android:textAlignment="center"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:fontFamily="@font/rajdhani_bold"
+                    android:textSize="@dimen/_15ssp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/primary_text"
+                    android:text="INDW vs AUSW"
+                    app:textAllCaps="false"/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:weightSum="3"
+                android:layout_weight="1.4"
+                android:layout_width="0dp"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/removeSpacing"
+                    android:id="@+id/battingStats"
+                    android:textAlignment="center"
+                    android:gravity="center"
+                    android:layout_weight="1.1"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    android:layout_width="0dp"
+                    android:textColor="@color/primary_text"
+                    android:layout_height="wrap_content"
+                    android:text="4(2)"
+                    app:textAllCaps="true"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/removeSpacing"
+                    android:gravity="center"
+                    android:id="@+id/bowlingStats"
+                    android:textAlignment="center"
+                    android:layout_weight="1.1"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    android:layout_width="0dp"
+                    android:textColor="@color/primary_text"
+                    android:layout_height="wrap_content"
+                    android:text="DNB"
+                    app:textAllCaps="true"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    style="@style/removeSpacing"
+                    android:id="@+id/matchDate"
+                    android:textAlignment="center"
+                    android:gravity="center"
+                    android:layout_weight="0.8"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    android:layout_width="0dp"
+                    android:textColor="@color/primary_text"
+                    android:layout_height="wrap_content"
+                    android:text="3 Sep"
+                    app:textAllCaps="false"/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        </LinearLayout>
+        <View
+            android:background="@color/low_contrast_2"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginStart="@dimen/_13sdp"
+            android:layout_marginEnd="@dimen/_13sdp"/>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+</LinearLayout>

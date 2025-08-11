@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 10/4/24, 8:46 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 10/4/24, 8:46 PM
+  ~  **********************************************************************/
+  -->
+
+<vector  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="70.248"
+    android:viewportHeight="64.493">
+    <path
+        android:fillColor="#ffb14d"
+        android:pathData="M16.669,11.538l10.564,8.232 -8.63,3.966 -17.54,-17.54a3.629,3.629 0,1 1,5.132 -5.132z"/>
+    <path
+        android:fillColor="#ff9e24"
+        android:pathData="M25.423,10.028l6.946,4.61 -6.3,6.3 -9.4,-9.4a3.629,3.629 0,0 1,5.132 -5.132z"/>
+    <path
+        android:fillColor="#ff8c00"
+        android:pathData="M32.796,7.136l4.7,2.369 -6.3,6.3 -5.776,-5.776a3.629,3.629 0,0 1,5.132 -5.132z"/>
+    <path
+        android:fillColor="#ff9e24"
+        android:pathData="M37.928,2.004l1.2,1.2 -2.8,7.464L32.794,7.137a3.629,3.629 0,0 1,5.132 -5.132z"/>
+    <path
+        android:fillColor="#ffb14d"
+        android:pathData="M18.603,23.736l8.166,8.165a14.59,14.59 45,0 0,12.611 4.159L70.249,64.493L70.249,40.341l-18.793,-16.357a14.585,14.585 0,0 0,-4.159 -12.611l-8.166,-8.166z"/>
+</vector>

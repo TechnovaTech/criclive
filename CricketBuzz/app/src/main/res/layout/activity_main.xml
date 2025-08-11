@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * Freecode
+  ~  *
+  ~  * Created by Freecodeoffiical on 8/5/25, 3:13 AM
+  ~  * Software Free Code Official
+  ~  * Copyright FreeCode 2025 . All rights reserved.
+  ~  * Last modified 8/5/25, 1:35 AM
+  ~  **********************************************************************/
+  -->
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:keepScreenOn="true"
+    android:orientation="vertical"
+    android:background="@color/primary_bg">
+
+
+    <com.nextzen.cricketbuzz.ui.custom.NestedScrollableHost
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/coordinator"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <com.nextzen.cricketbuzz.ui.custom.FixedViewPager
+            android:id="@+id/home_view_pager"
+            android:saveEnabled="false"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+
+    </com.nextzen.cricketbuzz.ui.custom.NestedScrollableHost>
+
+<!--
+    <FrameLayout
+        android:id="@+id/frameLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+-->
+
+
+
+    <com.nextzen.cricketbuzz.ui.custom.BannerAdsViewLayout
+        android:id="@+id/bannerAds"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/coordinator"
+        android:layout_centerInParent="true" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/coordinator"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <View
+            android:id="@+id/bottomnav_separator"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"
+            android:background="@color/low_contrast_fg"
+            app:layout_constraintBottom_toTopOf="@+id/bottomBar" />
+
+
+        <me.ibrahimsn.lib.SmoothBottomBar
+            android:id="@+id/bottomBar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_60sdp"
+            app:backgroundColor="@color/primary_bg"
+            app:indicatorColor="@color/tab_selected"
+            app:textColor="@color/white"
+            app:textSize="0sp"
+            app:iconSize="@dimen/_20sdp"
+            app:iconTint="@color/secondary_txt"
+            app:iconTintActive="@color/white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:menu="@menu/home_menu" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

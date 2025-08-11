@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config xmlns:tools="http://schemas.android.com/tools">
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">sportsapi360.com</domain>
+
+        <pin-set expiration="2025-12-31"
+            tools:ignore="MissingBackupPin">
+            <pin digest="SHA-256">ODBGDVwc19rnQSSiEqwxmA7jJuMDDpf85wgqmCzf4Do=</pin>
+            <!-- Add more pins if necessary -->
+        </pin-set>
+
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </domain-config>
+
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+</network-security-config>

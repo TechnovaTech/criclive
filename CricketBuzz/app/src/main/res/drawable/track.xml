@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Created by Pronab Sen Gupta on 11/12/23, 12:16 AM
+  ~ Software Engineer at Nextzen Limited
+  ~ Copyright CrickTime 2023 . All rights reserved.
+  ~ Last modified 11/12/23, 12:16 AM
+  -->
+
+<selector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:state_checked="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/grey"/>
+            <corners android:radius="100dp"/>
+        </shape>
+    </item>
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/switch_track_bg"/>
+            <corners android:radius="100dp"/>
+            <stroke android:width="1dp" android:color="#434343"/>
+        </shape>
+    </item>
+</selector>

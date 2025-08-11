@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 10/8/24, 1:05 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 10/8/24, 1:05 AM
+  ~  **********************************************************************/
+  -->
+
+<vector  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:height="16dp"
+    android:width="19dp"
+    android:viewportWidth="19"
+    android:viewportHeight="16">
+    <path
+        android:fillColor="@color/highlight_ac2"
+        android:pathData="M2,0L17,0A2,2 0,0 1,19 2L19,14A2,2 0,0 1,17 16L2,16A2,2 0,0 1,0 14L0,2A2,2 0,0 1,2 0z"
+        android:fillAlpha="0.06"/>
+    <path
+        android:fillColor="@color/highlight_ac2"
+        android:pathData="M5.08,11H4.36C4.2667,11 4.2333,10.9433 4.26,10.83L6,4.74C6.0333,4.6267 6.1133,4.57 6.24,4.57H7.24C7.3733,4.57 7.4533,4.6267 7.48,4.74L9.22,10.83C9.2467,10.9433 9.21,11 9.11,11H8.4C8.34,11 8.2967,10.99 8.27,10.97C8.25,10.9433 8.2333,10.8967 8.22,10.83L7.84,9.53H5.64L5.26,10.83C5.2333,10.9433 5.1733,11 5.08,11ZM6.72,5.53L5.84,8.73H7.65L6.76,5.53H6.72ZM11.2885,10.15H12.6985C13.1785,10.15 13.4185,9.9033 13.4185,9.41V6.16C13.4185,5.6667 13.1785,5.42 12.6985,5.42H11.2885C11.2152,5.42 11.1785,5.4533 11.1785,5.52V10.04C11.1785,10.1133 11.2152,10.15 11.2885,10.15ZM10.2085,10.83V4.74C10.2085,4.6267 10.2652,4.57 10.3785,4.57H12.8385C13.3252,4.57 13.7052,4.7067 13.9785,4.98C14.2585,5.2467 14.3985,5.6267 14.3985,6.12V9.45C14.3985,9.9367 14.2585,10.3167 13.9785,10.59C13.7052,10.8633 13.3252,11 12.8385,11H10.3785C10.2652,11 10.2085,10.9433 10.2085,10.83Z"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M2,0.25L17,0.25A1.75,1.75 0,0 1,18.75 2L18.75,14A1.75,1.75 0,0 1,17 15.75L2,15.75A1.75,1.75 0,0 1,0.25 14L0.25,2A1.75,1.75 0,0 1,2 0.25z"
+        android:strokeColor="@color/highlight_ac2"
+        android:strokeWidth="0.7"
+        android:strokeAlpha="0.5"/>
+</vector>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/7/24, 2:51 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/7/24, 2:51 PM
+  ~  **********************************************************************/
+  -->
+
+<LinearLayout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/_39sdp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:gravity="center_vertical"
+        android:id="@+id/user_profile_image_parent"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/user_profile_image"
+            android:tag="binding_4"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/placeholder"/>
+    </RelativeLayout>
+    <TextView
+        android:textSize="@dimen/_13ssp"
+        android:textColor="@color/secondary_txt"
+        android:gravity="top|center_horizontal"
+        android:id="@+id/user_zero_following_layout_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:text="Please Login or Signup to see your profile"
+        app:fontFamily="@font/abc_diatype_medium"/>
+    <RelativeLayout
+        android:id="@+id/user_zero_following_layout_cta"
+        android:visibility="visible"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_30sdp"
+        android:layout_marginTop="@dimen/_13sdp">
+        <View
+            android:background="@drawable/rounded_20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:alpha="0.7"
+            android:layout_alignStart="@+id/user_zero_following_layout_cta_text"
+            android:layout_alignEnd="@+id/user_zero_following_layout_cta_text"/>
+        <TextView
+            android:textSize="@dimen/_12ssp"
+            android:textColor="@color/white"
+            android:id="@+id/user_zero_following_layout_cta_text"
+            android:paddingLeft="@dimen/_21sdp"
+            android:paddingRight="@dimen/_21sdp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Login or Signup"
+            android:layout_centerInParent="true"
+            android:textAlignment="center"
+            app:fontFamily="@font/abc_diatype_medium"/>
+    </RelativeLayout>
+</LinearLayout>

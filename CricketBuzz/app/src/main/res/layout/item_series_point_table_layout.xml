@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/9/24, 4:52 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/9/24, 4:52 PM
+  ~  **********************************************************************/
+  -->
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/_10sdp"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent">
+        <View
+            android:background="@color/low_contrast_fg"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/group_name"
+                android:layout_alignBottom="@+id/other_option_separator"
+                android:alpha="0.02"
+                android:background="@color/secondary_txt" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/group_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_15sdp"
+                android:paddingTop="@dimen/_11sdp"
+                android:text=""
+                android:textAllCaps="true"
+                android:textColor="@color/primary_text"
+                android:textSize="@dimen/_13ssp"
+                app:fontFamily="@font/abc_diatype_bold" />
+            <View
+                android:id="@+id/other_option_separator"
+                android:background="@color/low_contrast_fg"
+                android:layout_width="match_parent"
+                android:layout_below="@+id/group_name"
+                android:layout_marginTop="@dimen/_11sdp"
+                android:layout_height="1dp"/>
+        </RelativeLayout>
+
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:id="@+id/element_dynamic_series_point_table_background"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_26sdp"
+            android:paddingStart="@dimen/_7sdp"
+            android:paddingEnd="@dimen/_12sdp">
+            <TextView
+                android:textSize="@dimen/_8ssp"
+                android:textColor="@color/secondary_txt"
+                android:ellipsize="marquee"
+                android:gravity="center"
+                android:id="@+id/element_dynamic_series_point_table_rank"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:visibility="gone"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/rank"
+                android:scrollHorizontally="true"
+                android:singleLine="true"
+                android:includeFontPadding="false"
+                android:freezesText="true"
+                android:layout_weight="1"
+                android:marqueeRepeatLimit="2"
+                android:layout_marginStart="@dimen/_3sdp"
+                app:fontFamily="@font/abc_diatype_regular"/>
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@+id/element_points_table_team_content_holder"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="3">
+                <TextView
+                    android:textSize="@dimen/_10ssp"
+                    android:textColor="@color/secondary_txt"
+                    android:ellipsize="marquee"
+                    android:id="@+id/element_dynamic_series_point_table_team_name"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/team"
+                    android:scrollHorizontally="true"
+                    android:singleLine="true"
+                    android:includeFontPadding="false"
+                    android:freezesText="true"
+                    android:marqueeRepeatLimit="2"
+                    android:layout_marginStart="@dimen/_3sdp"
+                    app:fontFamily="@font/abc_diatype_regular"/>
+            </LinearLayout>
+            <TextView
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/secondary_txt"
+                android:gravity="end"
+                android:id="@+id/element_dynamic_series_point_table_P"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="P"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                app:fontFamily="@font/abc_diatype_regular"/>
+            <TextView
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/secondary_txt"
+                android:gravity="end"
+                android:id="@+id/element_dynamic_series_point_table_W"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="W"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                app:fontFamily="@font/abc_diatype_regular"/>
+            <TextView
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/secondary_txt"
+                android:gravity="end"
+                android:id="@+id/element_dynamic_series_point_table_L"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="L"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                app:fontFamily="@font/abc_diatype_regular"/>
+            <TextView
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/secondary_txt"
+                android:gravity="end"
+                android:id="@+id/element_dynamic_series_point_table_NR"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="NR"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                app:fontFamily="@font/abc_diatype_regular"/>
+            <TextView
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/secondary_txt"
+                android:gravity="end"
+                android:id="@+id/element_dynamic_series_point_table_NRR"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="NRR"
+                android:includeFontPadding="false"
+                android:layout_weight="1.2"
+                app:fontFamily="@font/abc_diatype_regular"/>
+
+            <TextView
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/secondary_txt"
+                android:gravity="end"
+                android:id="@+id/element_dynamic_series_point_table_pts"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/pts"
+                android:includeFontPadding="false"
+                android:layout_weight="1"
+                app:fontFamily="@font/abc_diatype_medium"/>
+
+        </LinearLayout>
+        <View
+            android:background="@color/low_contrast_fg"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/seriesPointTableRv"
+            android:background="@color/transparent"
+            android:layout_width="match_parent"
+            tools:itemCount="4"
+            tools:listitem="@layout/item_series_points_table_card"
+            android:layout_height="wrap_content"/>
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

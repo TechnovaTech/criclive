@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "842284391297",
+    "project_id": "sample-firebase-ai-app-b01e9",
+    "storage_bucket": "sample-firebase-ai-app-b01e9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842284391297:android:204ea4f2fcaab847dca680",
+        "android_client_info": {
+          "package_name": "com.nextzen.cricketbuzz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3F6PMruF8crwFVc3zGoKCOhiOAyA0VYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

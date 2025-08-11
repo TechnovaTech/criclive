@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  * 
+  ~  * Created by Pronab Sen Gupta on 8/13/24, 12:51 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/13/24, 12:51 AM
+  ~  **********************************************************************/
+  -->
+
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@color/primary_bg"
+    android:layout_height="match_parent">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_marginTop="18dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:visibility="visible"
+            android:layout_marginStart="5dp"
+            android:layout_marginEnd="5dp"
+            android:id="@+id/matchInfoLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_marginTop="5dp"
+                style="@style/removeSpacing"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/abc_diatype_bold"
+                android:maxLines="1"
+                android:text="Playing Style"
+                android:textColor="@color/primary_text" />
+
+
+            <LinearLayout
+                android:layout_marginTop="10dp"
+                android:padding="10dp"
+                android:background="@drawable/full_rounded_ce_primary_fg_6sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:weightSum="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="5dp"
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.6"
+                        android:textColor="@color/secondary_txt"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_regular"
+                        android:maxLines="1"
+                        android:text="Role"
+                        android:textSize="13sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/playerRole"
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_weight="1.4"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:maxLines="2"
+                        android:text=""
+                        android:textColor="@color/primary_text" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <View
+                    android:layout_marginTop="10dp"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:alpha="0.06"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_marginTop="10dp"
+                    android:weightSum="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="5dp"
+                        android:layout_weight="0.6"
+                        android:textColor="@color/secondary_txt"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_regular"
+                        android:maxLines="1"
+                        android:text="Batting Style"
+                        android:textSize="13sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/playerBattingStyle"
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_weight="1.4"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        android:maxLines="2"
+                        android:text=""
+                        android:textColor="@color/primary_text" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <View
+                    android:layout_marginTop="10dp"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:alpha="0.06"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_marginTop="10dp"
+                    android:weightSum="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="5dp"
+                        android:layout_weight="0.6"
+                        android:textColor="@color/secondary_txt"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_regular"
+                        android:maxLines="1"
+                        android:text="Bowling Style"
+                        android:textSize="13sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/playerBowlingStyle"
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_weight="1.4"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        android:maxLines="2"
+                        android:text=""
+                        android:textColor="@color/primary_text" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+            </LinearLayout>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/aboutPlayerName"
+                android:layout_marginTop="10dp"
+                style="@style/removeSpacing"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/abc_diatype_bold"
+                android:maxLines="1"
+                android:text="About"
+                android:textColor="@color/primary_text" />
+
+
+            <LinearLayout
+                android:layout_marginTop="10dp"
+                android:padding="10dp"
+                android:background="@drawable/full_rounded_ce_primary_fg_6sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:weightSum="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="5dp"
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.6"
+                        android:textColor="@color/secondary_txt"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_regular"
+                        android:maxLines="1"
+                        android:text="Name:"
+                        android:textSize="13sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/playerFullName"
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_weight="1.4"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        android:maxLines="2"
+                        android:text=""
+                        android:textColor="@color/primary_text" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <View
+                    android:layout_marginTop="10dp"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:alpha="0.06"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_marginTop="10dp"
+                    android:weightSum="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="5dp"
+                        android:layout_weight="0.6"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_regular"
+                        android:maxLines="1"
+                        android:textColor="@color/secondary_txt"
+                        android:text="Birth Place"
+                        android:textSize="13sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/playerBirthPlace"
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_weight="1.4"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        android:maxLines="1"
+                        android:text=""
+                        android:textColor="@color/primary_text" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <View
+                    android:layout_marginTop="10dp"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:alpha="0.06"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_marginTop="10dp"
+                    android:weightSum="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="5dp"
+                        android:layout_weight="0.6"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_regular"
+                        android:maxLines="1"
+                        android:text="Birth"
+                        android:textColor="@color/secondary_txt"
+                        android:textSize="13sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/playerDateOfBirth"
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_weight="1.4"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        android:maxLines="2"
+                        android:text=""
+                        android:textColor="@color/primary_text" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <View
+                    android:layout_marginTop="10dp"
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:alpha="0.06"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_marginTop="10dp"
+                    android:weightSum="2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="5dp"
+                        android:layout_weight="0.6"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_regular"
+                        android:maxLines="1"
+                        android:text="Team"
+                        android:textColor="@color/secondary_txt"
+                        android:textSize="13sp" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/playerIntTeam"
+                        style="@style/removeSpacing"
+                        android:layout_width="0dp"
+                        android:layout_weight="1.4"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        android:maxLines="2"
+                        android:text=""
+                        android:textColor="@color/primary_text" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/aboutPlayerTeams"
+                android:layout_marginTop="10dp"
+                style="@style/removeSpacing"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/abc_diatype_bold"
+                android:maxLines="1"
+                android:visibility="gone"
+                android:text="Teams Played For"
+                android:textColor="@color/primary_text" />
+
+
+            <LinearLayout
+                android:id="@+id/playerTeamsLayout"
+                android:layout_marginTop="10dp"
+                android:padding="@dimen/_5sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <com.nextzen.cricketbuzz.ui.custom.NestedScrollableHost
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/playerTeamsRv"
+                        tools:itemCount="3"
+                        tools:listitem="@layout/item_player_info_team_card"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                </com.nextzen.cricketbuzz.ui.custom.NestedScrollableHost>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="10dp"
+                android:padding="13dp"
+                android:background="@drawable/full_rounded_ce_primary_fg_6sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/playerDescription"
+                    android:layout_width="match_parent"
+                    android:textColor="@color/primary_text"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/abc_diatype_regular"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+</androidx.core.widget.NestedScrollView>

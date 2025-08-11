@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Created by Pronab Sen Gupta on 11/12/23, 12:16 AM
+  ~ Software Engineer at Nextzen Limited
+  ~ Copyright CrickTime 2023 . All rights reserved.
+  ~ Last modified 11/12/23, 12:16 AM
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt" android:height="18.541dp" android:width="15.451dp" android:viewportWidth="15.451" android:viewportHeight="18.541">
+    <path android:fillColor="@color/primary_text" android:pathData="M13.133,6.18V5.408a5.408,5.408 0,1 0,-10.816 0V6.18A2.32,2.32 0,0 0,0 8.5v7.726a2.32,2.32 0,0 0,2.318 2.318H13.133a2.32,2.32 0,0 0,2.318 -2.318V8.5A2.32,2.32 0,0 0,13.133 6.18ZM3.863,5.408a3.863,3.863 0,0 1,7.726 0V6.18H3.863ZM13.906,16.224a0.773,0.773 0,0 1,-0.773 0.773H2.318a0.773,0.773 0,0 1,-0.773 -0.773V8.5a0.773,0.773 0,0 1,0.773 -0.773H13.133a0.773,0.773 0,0 1,0.773 0.773v7.725Z"/>
+    <path android:fillColor="@color/primary_text" android:pathData="M7.726,8.884a2.312,2.312 0,0 0,-0.773 4.493v1.3a0.773,0.773 0,0 0,1.545 0v-1.3A2.312,2.312 0,0 0,7.726 8.884ZM7.726,11.974a0.773,0.773 0,1 1,0.773 -0.773A0.773,0.773 0,0 1,7.726 11.974Z"/>
+</vector>

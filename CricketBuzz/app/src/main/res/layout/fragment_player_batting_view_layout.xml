@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  * 
+  ~  * Created by Pronab Sen Gupta on 8/13/24, 2:22 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/13/24, 2:22 AM
+  ~  **********************************************************************/
+  -->
+<TableLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginTop="@dimen/_10sdp"
+    android:layout_marginStart="@dimen/_5sdp"
+    android:layout_marginEnd="@dimen/_5sdp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:background="@drawable/top_start_round_dialog_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:paddingVertical="10dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="-"
+                android:textSize="20sp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/matches"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rajdhani_bold"
+                style="@style/removeSpacing" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="13sp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Matches"
+                android:fontFamily="@font/abc_diatype_medium"
+                style="@style/removeSpacing" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:background="@color/primary_fg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:paddingVertical="10dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="-"
+                android:textSize="20sp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/innings"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rajdhani_bold"
+                style="@style/removeSpacing" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="13sp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Innings"
+                android:fontFamily="@font/abc_diatype_medium"
+                style="@style/removeSpacing" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:background="@drawable/top_end_round_dialog_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:paddingVertical="10dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="-"
+                android:textSize="20sp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/runs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rajdhani_bold"
+                style="@style/removeSpacing" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="13sp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Runs"
+                android:fontFamily="@font/abc_diatype_medium"
+                style="@style/removeSpacing" />
+
+        </LinearLayout>
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:background="@color/primary_fg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:paddingVertical="10dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="-"
+                android:textSize="20sp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/hundreds"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rajdhani_bold"
+                style="@style/removeSpacing" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="13sp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="100s"
+                android:fontFamily="@font/abc_diatype_medium"
+                style="@style/removeSpacing" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:background="@color/primary_fg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:paddingVertical="10dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="-"
+                android:textSize="20sp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/fifties"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rajdhani_bold"
+                style="@style/removeSpacing" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="13sp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="50s"
+                android:fontFamily="@font/abc_diatype_medium"
+                style="@style/removeSpacing" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:background="@color/primary_fg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:paddingVertical="10dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="-"
+                android:textSize="20sp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/average"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rajdhani_bold"
+                style="@style/removeSpacing" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="13sp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Avg"
+                android:fontFamily="@font/abc_diatype_medium"
+                style="@style/removeSpacing" />
+
+        </LinearLayout>
+
+
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:background="@drawable/bottom_start_round_dialog_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:paddingVertical="10dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="-"
+                android:maxLines="1"
+                android:textSize="20sp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/strikeRate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rajdhani_bold"
+                style="@style/removeSpacing" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_marginTop="@dimen/_3sdp"
+                android:textSize="13sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="S/R"
+                android:fontFamily="@font/abc_diatype_medium"
+                style="@style/removeSpacing" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:background="@color/primary_fg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:paddingVertical="10dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="-"
+                android:maxLines="1"
+                android:textSize="20sp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/fours"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rajdhani_bold"
+                style="@style/removeSpacing" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="13sp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fours"
+                android:fontFamily="@font/abc_diatype_medium"
+                style="@style/removeSpacing" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:background="@drawable/bottom_end_round_dialog_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:paddingVertical="10dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="-"
+                android:textSize="20sp"
+                android:textColor="@color/primary_text"
+                android:id="@+id/sixes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/rajdhani_bold"
+                style="@style/removeSpacing" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="13sp"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sixes"
+                android:fontFamily="@font/abc_diatype_medium"
+                style="@style/removeSpacing" />
+
+        </LinearLayout>
+
+    </TableRow>
+
+
+</TableLayout>

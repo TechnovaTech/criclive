@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 9/4/24, 12:37 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 9/4/24, 12:37 AM
+  ~  **********************************************************************/
+  -->
+
+<com.nextzen.cricketbuzz.ui.custom.SpringRelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/floating_bubble_root"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:orientation="vertical"
+    android:paddingTop="20dp">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/floating_vs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:background="@drawable/top_rounded_grey_floating"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:ellipsize="end"
+            android:paddingBottom="12dp"
+            android:text=""
+            android:maxLines="1"
+            android:textColor="#ffffff"
+            android:textSize="@dimen/_10ssp"
+            android:visibility="invisible"
+            app:layout_constraintBottom_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+
+
+        <!--<LinearLayout
+            android:id="@+id/floating_bottom_sheet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignStart="@+id/floating_cardview"
+            android:layout_alignEnd="@+id/floating_cardview"
+            android:layout_alignBottom="@+id/floating_cardview"
+            android:layout_marginLeft="12dp"
+            android:layout_marginRight="12dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/bottom_rounded_white_8dp"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:elevation="4dp"
+            android:paddingTop="6dp"
+            android:visibility="gone">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/floating_session_odds_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp"
+                android:paddingBottom="8dp">
+
+                <LinearLayout
+                    android:id="@+id/floating_odds_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:alpha="1"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingTop="8dp"
+                    android:visibility="visible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:ignore="NotSibling">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/floating_rate_team"
+                        android:layout_width="30dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/full_rounded_small"
+                        android:backgroundTint="#ff5722"
+                        android:fontFamily="@font/sf_regular"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:padding="3dp"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        app:autoSizeMaxTextSize="11sp"
+                        app:autoSizeMinTextSize="7sp"
+                        app:autoSizeTextType="uniform" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/floating_rate1"
+                        android:layout_width="25dp"
+                        android:layout_height="20dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginLeft="8dp"
+                        android:background="@drawable/floating_blue_odds"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:padding="3dp"
+                        android:textColor="#ffffff"
+                        app:autoSizeMaxTextSize="11sp"
+                        app:autoSizeMinTextSize="7sp"
+                        app:autoSizeTextType="uniform" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/floating_rate2"
+                        android:layout_width="25dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/floating_red_odds"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:padding="3dp"
+                        android:textColor="#ffffff"
+                        app:autoSizeMaxTextSize="11sp"
+                        app:autoSizeMinTextSize="7sp"
+                        app:autoSizeTextType="uniform" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/floating_session_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:alpha="1"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingTop="8dp"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="0"
+                    app:layout_constraintEnd_toEndOf="0"
+                    app:layout_constraintStart_toStartOf="0"
+                    app:layout_constraintTop_toBottomOf="@+id/floating_odds_layout">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/floating_session_overs"
+                        android:layout_width="30dp"
+                        android:layout_height="20dp"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:padding="3dp"
+                        android:text="-"
+                        android:textColor="#1b202d"
+                        android:textStyle="bold"
+                        app:autoSizeMaxTextSize="11sp"
+                        app:autoSizeMinTextSize="7sp"
+                        app:autoSizeTextType="uniform" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/floating_session_1"
+                        android:layout_width="25dp"
+                        android:layout_height="20dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginLeft="8dp"
+                        android:background="@drawable/floating_blue_odds"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:padding="3dp"
+                        android:text="-"
+                        android:textColor="#ffffff"
+                        app:autoSizeMaxTextSize="11sp"
+                        app:autoSizeMinTextSize="7sp"
+                        app:autoSizeTextType="uniform" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/floating_session_2"
+                        android:layout_width="25dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/floating_red_odds"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:padding="4dp"
+                        android:text="-"
+                        android:textColor="#ffffff"
+                        app:autoSizeMaxTextSize="11sp"
+                        app:autoSizeMinTextSize="7sp"
+                        app:autoSizeTextType="uniform" />
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>-->
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/floating_cardview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:paddingTop="100dp"
+            android:visibility="visible"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="6dp"
+            app:cardElevation="6dp"
+            app:cardMaxElevation="6dp"
+            app:cardUseCompatPadding="true">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="130dp"
+                android:layout_height="wrap_content"
+                android:clipChildren="true"
+                android:clipToPadding="true">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/floating_current"
+                    android:layout_width="wrap_content"
+                    android:layout_height="22dp"
+                    android:background="@drawable/rounded_right_top_left"
+                    android:backgroundTint="@color/red"
+                    android:elevation="8dp"
+                    android:fontFamily="@font/abc_diatype_bold"
+                    android:paddingLeft="10.5dp"
+                    android:paddingTop="1dp"
+                    android:paddingRight="10.5dp"
+                    android:paddingBottom="1dp"
+                    android:textColor="@color/white"
+                    android:textSize="13sp"
+                    android:visibility="invisible"
+                    app:layout_constraintBottom_toTopOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/batting_team_logo"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginTop="11dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/placeholder"
+                    android:visibility="invisible"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.constraintlayout.widget.Barrier
+                    android:id="@+id/barrier_top"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:barrierDirection="bottom" />
+
+                <ProgressBar
+                    android:id="@+id/floating_progress"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:includeFontPadding="false"
+                    android:indeterminateTint="#b9797777"
+                    android:padding="2dp"
+                    android:textStyle="bold"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/floating_score"
+                    style="@style/removeSpacing"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:fontFamily="@font/rajdhani_bold"
+                    android:includeFontPadding="false"
+                    android:text="179-9"
+                    android:textColor="@color/live_team_score"
+                    android:textSize="@dimen/_16ssp"
+                    android:visibility="invisible"
+                    app:layout_constraintHorizontal_bias="0.8"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toLeftOf="@+id/team1_logo"
+                    app:layout_constraintStart_toEndOf="@+id/batting_team_logo"
+                    app:layout_constraintTop_toBottomOf="@+id/barrier_top"
+                    app:layout_constraintTop_toTopOf="@+id/batting_team_logo" />
+
+                <TextView
+                    android:id="@+id/floating_crr"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    android:includeFontPadding="false"
+                    android:text="CR: 7.89"
+                    android:textColor="@color/secondary_txt"
+                    android:textSize="11sp"
+                    android:visibility="invisible"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/batting_team_logo"
+                    app:layout_constraintTop_toBottomOf="@+id/floating_score" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/floating_overs"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    android:includeFontPadding="false"
+                    android:paddingStart="4dp"
+                    android:paddingBottom="2dp"
+                    android:text="50 Ov"
+                    android:textColor="@color/secondary_txt"
+                    android:textSize="12sp"
+                    android:visibility="invisible"
+                    app:layout_constraintBottom_toBottomOf="@+id/floating_score"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintRight_toLeftOf="@+id/team1_logo"
+                    app:layout_constraintStart_toEndOf="@+id/floating_score" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/appCompatTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:textColor="#000000"
+                    android:textSize="11sp"
+                    app:layout_constraintEnd_toEndOf="@+id/floating_score"
+                    app:layout_constraintTop_toBottomOf="@+id/floating_score" />
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/team1_logo"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginBottom="@dimen/_5sdp"
+                    android:layout_marginTop="11dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/placeholder"
+                    android:visibility="invisible"
+                    app:layout_constraintRight_toLeftOf="@+id/team2_logo"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/floating_team1_short"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_2sdp"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    android:text="RCB"
+                    android:textColor="@color/primary_text"
+                    android:textSize="@dimen/_11ssp"
+                    android:visibility="invisible"
+                    app:layout_constraintBottom_toBottomOf="@+id/team1_logo"
+                    app:layout_constraintStart_toEndOf="@+id/team1_logo"
+                    app:layout_constraintTop_toTopOf="@+id/team1_logo" />
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/floating_vs_icon"
+                    android:layout_width="@dimen/_10sdp"
+                    android:layout_height="@dimen/_10sdp"
+                    android:alpha="0.5"
+                    app:layout_constraintBottom_toBottomOf="@+id/team1_logo"
+                    app:layout_constraintEnd_toStartOf="@+id/floating_team2_short"
+                    app:layout_constraintStart_toEndOf="@+id/floating_team1_short"
+                    app:layout_constraintTop_toTopOf="@+id/team1_logo"
+                    android:visibility="invisible"
+                    app:srcCompat="@drawable/ic_home_vs"
+                    app:tint="@color/primary_text"/>
+                <TextView
+                    android:id="@+id/floating_team2_short"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/_2sdp"
+                    android:fontFamily="@font/abc_diatype_medium"
+                    android:text="RCB"
+                    android:textColor="@color/primary_text"
+                    android:textSize="@dimen/_11ssp"
+                    android:visibility="invisible"
+                    app:layout_constraintBottom_toBottomOf="@+id/team2_logo"
+                    app:layout_constraintEnd_toStartOf="@+id/team2_logo"
+                    app:layout_constraintTop_toTopOf="@+id/team2_logo" />
+
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/team2_logo"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginEnd="2dp"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginBottom="@dimen/_5sdp"
+                    android:alpha="0.7"
+                    android:padding="-5dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/placeholder"
+                    android:visibility="invisible"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+
+
+                <androidx.constraintlayout.widget.Barrier
+                    android:id="@+id/barrier"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:barrierDirection="bottom"
+                    app:constraint_referenced_ids="floating_overs,team1_logo,floating_crr" />
+
+                <LinearLayout
+                    android:id="@+id/comment_top"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:alpha="0.2"
+                    android:background="@color/grey"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    app:layout_constraintBottom_toTopOf="@+id/comment"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/comment"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="5dp"
+                    android:fontFamily="@font/abc_diatype_bold"
+                    android:gravity="start"
+                    android:paddingStart="8dp"
+                    android:paddingTop="3dp"
+                    android:paddingEnd="8dp"
+                    android:paddingBottom="2dp"
+                    android:text="India need 150 run in 20 overs"
+                    android:textAlignment="textStart"
+                    android:textColor="@color/secondary_txt"
+                    android:textSize="10sp"
+                    android:visibility="invisible"
+                    app:layout_constraintBottom_toBottomOf="@+id/barrier3"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="@+id/team2_logo"
+                    app:layout_constraintTop_toBottomOf="@+id/barrier" />
+
+                <androidx.constraintlayout.widget.Barrier
+                    android:id="@+id/barrier3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:barrierDirection="bottom"
+                    app:constraint_referenced_ids="comment" />
+
+                <LinearLayout
+                    android:id="@+id/floating_internet_sheet"
+                    android:layout_width="0dp"
+                    android:layout_height="20dp"
+                    android:alpha="0"
+                    android:background="@drawable/floating_internet_sheet_red_bg"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:srcCompat="@drawable/ic_internet_not_available" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:text="@string/no_internet"
+                        android:textColor="@color/white"
+                        android:textSize="10sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/floating_sound_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:background="@drawable/rounded_right_top_left"
+                    android:backgroundTint="@color/red"
+                    android:orientation="horizontal"
+                    android:visibility="invisible"
+                    app:layout_constraintBottom_toBottomOf="@+id/floating_internet_sheet"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <!--   <androidx.appcompat.widget.AppCompatImageView
+                           android:id="@+id/floating_sound_image"
+                           android:layout_width="12dp"
+                           android:layout_height="12dp"
+                           android:layout_gravity="center"
+                           android:layout_marginStart="9dp"
+                           android:layout_marginLeft="9dp"
+                           app:srcCompat="@drawable/ic_speaker" />-->
+
+                    <!-- <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/floating_current"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/abc_diatype_medium"
+                        android:paddingStart="5.5dp"
+                        android:paddingTop="1dp"
+                        android:paddingEnd="8dp"
+                        android:paddingBottom="1dp"
+                        android:text="6"
+                        android:textColor="@color/white"
+                        android:textSize="12sp"
+                        android:visibility="invisible" />-->
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_below="@+id/floating_cardview"
+            android:layout_alignStart="@+id/floating_cardview"
+            android:layout_alignEnd="@+id/floating_cardview"
+            android:layout_marginTop="-14dp" />
+    </RelativeLayout>
+</com.nextzen.cricketbuzz.ui.custom.SpringRelativeLayout>

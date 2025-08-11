@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/18/24, 4:58 PM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/18/24, 4:58 PM
+  ~  **********************************************************************/
+  -->
+
+<LinearLayout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/ball_type_main_lay"
+    android:paddingTop="@dimen/_5sdp"
+    android:paddingBottom="@dimen/_5sdp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/_13sdp"
+    android:paddingEnd="@dimen/_13sdp">
+    <LinearLayout
+        android:paddingBottom="@dimen/_5sdp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@+id/current_ball_stat_lay"
+            android:paddingTop="@dimen/_5sdp"
+            android:paddingBottom="@dimen/_5sdp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+            <TextView
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/primary_text"
+                android:layout_gravity="center"
+                android:id="@+id/cmtry_ball_over"
+                android:paddingTop="@dimen/_2sdp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/abc_diatype_medium"
+                app:fontFamily="@font/abc_diatype_medium"/>
+            <TextView
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_text"
+                android:gravity="center"
+                android:id="@+id/cmtry_ball_score"
+                android:background="@drawable/primary_circle"
+                android:padding="4dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_7sdp"
+                android:fontFamily="@font/abc_diatype_medium"
+                app:fontFamily="@font/abc_diatype_medium"/>
+            <TextView
+                android:textSize="@dimen/_10ssp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_text"
+                android:gravity="center"
+                android:id="@+id/cmtry_ball_score_alt"
+                android:background="@drawable/primary_circle"
+                android:padding="4dp"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/abc_diatype_medium"
+                android:layout_marginStart="@dimen/_6sdp"
+                android:layout_marginEnd="@dimen/_10sdp"
+                app:fontFamily="@font/abc_diatype_medium"/>
+        </LinearLayout>
+        <TextView
+            android:textSize="@dimen/_13ssp"
+            android:textColor="@color/primary_text"
+            android:id="@+id/cmtry_ball_c2"
+            android:layout_marginStart="@dimen/_2sdp"
+            android:textAlignment="viewStart"
+            android:gravity="center|start"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:lineSpacingMultiplier="1.0"
+            android:fontFamily="@font/abc_diatype_medium"
+            android:paddingStart="@dimen/_13sdp"
+            android:paddingEnd="@dimen/_5sdp"
+            app:fontFamily="@font/abc_diatype_medium"/>
+    </LinearLayout>
+    <View
+        android:id="@+id/sep_view2"
+        android:background="@color/low_contrast_fg"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_1sdp"
+        android:layout_marginTop="@dimen/_2sdp"/>
+</LinearLayout>

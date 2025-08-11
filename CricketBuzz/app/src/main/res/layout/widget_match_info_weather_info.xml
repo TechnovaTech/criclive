@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ /**********************************************************************
+  ~  * CrickTime
+  ~  *
+  ~  * Created by Pronab Sen Gupta on 8/15/24, 1:49 AM
+  ~  * Software Engineer at Nextzen Limited
+  ~  * Copyright CrickTime 2024 . All rights reserved.
+  ~  * Last modified 8/15/24, 1:49 AM
+  ~  **********************************************************************/
+  -->
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/weather_info_parent"
+    android:layout_width="match_parent"
+    android:visibility="gone"
+    android:background="@color/primary_bg"
+    android:layout_marginLeft="@dimen/_10sdp"
+    android:layout_marginTop="@dimen/_20sdp"
+    android:layout_marginRight="@dimen/_10sdp"
+    android:layout_height="wrap_content">
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/match_info_series"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:textSize="@dimen/_14ssp"
+            android:textColor="@color/primary_text"
+            android:text="Weather Conditions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:fontFamily="@font/abc_diatype_bold"/>
+
+
+        <RelativeLayout
+            android:id="@+id/info_team1_playing_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <View
+                android:background="@drawable/all_round_6sdp_transparent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/info_weather_layout"
+                android:layout_alignBottom="@+id/info_weather_layout"
+                android:alpha="0.05"/>
+            <View
+                android:background="@drawable/all_round_6sdp_transparent_light"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/info_weather_layout"
+                android:layout_alignBottom="@+id/info_weather_layout"
+                android:alpha="1"/>
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/info_weather_layout"
+                android:padding="@dimen/_10sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/info_temperature_img"
+                    android:layout_width="@dimen/_22sdp"
+                    android:layout_height="@dimen/_22sdp"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:alpha="0.9"
+                    app:layout_constraintBottom_toBottomOf="@+id/info_weather_type"
+                    app:layout_constraintStart_toEndOf="@+id/info_weather_type"
+                    app:layout_constraintTop_toTopOf="@+id/info_weather_type"
+                    app:srcCompat="@drawable/ic_temperature"/>
+                <TextView
+                    android:textSize="@dimen/_18ssp"
+                    android:textColor="@color/primary_text"
+                    android:id="@+id/info_temperature"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_1sdp"
+                    android:fontFamily="@font/rajdhani_bold"
+                    app:layout_constraintBottom_toBottomOf="@+id/info_temperature_img"
+                    app:layout_constraintStart_toEndOf="@+id/info_temperature_img"
+                    app:layout_constraintTop_toTopOf="@+id/info_temperature_img"/>
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/info_inside"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    app:layout_constraintBottom_toBottomOf="@+id/info_temperature_img"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/info_temperature"
+                    app:layout_constraintTop_toTopOf="@+id/info_temperature_img">
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/info_humidity_img"
+                        android:padding="@dimen/_4sdp"
+                        android:layout_width="@dimen/_25sdp"
+                        android:layout_height="@dimen/_25sdp"
+                        android:alpha="0.9"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:srcCompat="@drawable/ic_humidity"/>
+                    <TextView
+                        android:textSize="@dimen/_14ssp"
+                        android:alpha="0.9"
+                        android:textColor="@color/primary_text"
+                        android:id="@+id/info_humidity"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_3sdp"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        app:layout_constraintBottom_toBottomOf="@+id/info_humidity_img"
+                        app:layout_constraintStart_toEndOf="@+id/info_humidity_img"
+                        app:layout_constraintTop_toTopOf="@+id/info_humidity_img"/>
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/info_wind_img"
+                        android:padding="@dimen/_4sdp"
+                        android:layout_width="@dimen/_26sdp"
+                        android:layout_height="@dimen/_26sdp"
+                        android:alpha="0.9"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/info_humidity_img"
+                        app:srcCompat="@drawable/ic_wind"/>
+                    <TextView
+                        android:textSize="@dimen/_13ssp"
+                        android:id="@+id/info_wind"
+                        android:layout_width="0dp"
+                        android:alpha="0.9"
+                        android:textColor="@color/primary_text"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/_3sdp"
+                        android:fontFamily="@font/abc_diatype_bold"
+                        app:layout_constraintBottom_toBottomOf="@+id/info_wind_img"
+                        app:layout_constraintStart_toEndOf="@+id/info_wind_img"
+                        app:layout_constraintTop_toTopOf="@+id/info_wind_img"/>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <RelativeLayout
+                    android:id="@+id/info_weather_type"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/_5sdp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/info_weather_type_img"
+                        android:layout_width="@dimen/_45sdp"
+                        android:layout_height="@dimen/_45sdp"
+                        android:layout_centerHorizontal="true"
+                        android:alpha="0.9"
+                        app:layout_constraintStart_toStartOf="parent"/>
+                </RelativeLayout>
+                <TextView
+                    android:textSize="@dimen/_15ssp"
+                    android:textColor="@color/primary_text"
+                    android:gravity="left"
+                    android:id="@+id/info_weather_type_txt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:layout_centerHorizontal="true"
+                    android:fontFamily="@font/abc_diatype_bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/info_weather_type"/>
+                <View
+                    android:id="@+id/info_view"
+                    android:background="@color/low_contrast_fg"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="@dimen/_7sdp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/info_weather_type_txt"/>
+                <TextView
+                    android:textSize="@dimen/_10sdp"
+                    android:textColor="@color/secondary_txt"
+                    android:id="@+id/info_today_at_txt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:text=""
+                    android:fontFamily="@font/abc_diatype_bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/info_view"/>
+                <TextView
+                    android:textSize="@dimen/_13ssp"
+                    android:textColor="@color/secondary_txt"
+                    android:id="@+id/info_today_at"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_7sdp"
+                    android:fontFamily="@font/abc_diatype_bold"
+                    app:layout_constraintBottom_toBottomOf="@+id/info_today_at_txt"
+                    app:layout_constraintStart_toEndOf="@+id/info_today_at_txt"
+                    app:layout_constraintTop_toBottomOf="@+id/info_view"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </RelativeLayout>
+
+    </LinearLayout>
+</RelativeLayout>
